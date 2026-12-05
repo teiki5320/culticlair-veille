@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "misAJourLe": "2026-12-05",
+  "aides": [
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "www-paysdelaloire-fr-les-aides-dotation-jeunes-agriculteurs-dja-feader",
+      "titre": "Dotation jeunes agriculteurs (DJA)",
+      "organisme": "Région Pays de la Loire",
+      "resume": "Une aide de la Région pour s'installer en agriculture quand on est jeune. Il faut d'abord faire une étude d'installation, puis la demande se fait en ligne sur le portail des aides de la Région.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://www.paysdelaloire.fr/les-aides/dotation-jeunes-agriculteurs-dja-feader",
+      "source": "https://www.paysdelaloire.fr/les-aides/dotation-jeunes-agriculteurs-dja-feader",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "www-paysdelaloire-fr-les-aides-pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique",
+      "titre": "Pass bio et suivi bio : se faire aider pour passer en bio",
+      "organisme": "Région Pays de la Loire",
+      "resume": "La Région paie une partie du temps d'un technicien bio : un diagnostic ou une étude avant la conversion, puis un suivi pendant cinq ans. Pour les agriculteurs à titre principal qui convertissent au moins la moitié de leur surface.",
+      "themes": [
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://www.paysdelaloire.fr/les-aides/pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique",
+      "source": "https://www.paysdelaloire.fr/les-aides/pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "www-paysdelaloire-fr-paysdelaloire-fr-aidescanicule",
+      "titre": "Plan canicule : équipements pour les élevages",
+      "organisme": "Région Pays de la Loire",
+      "resume": "La Région finance des équipements qui aident les éleveurs à protéger leurs animaux des fortes chaleurs. Pour les élevages de bovins, ovins, caprins, porcins, volailles et lapins, un seul dossier par demandeur.",
+      "themes": [
+        "elevage",
+        "batiments",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": "2027-01-05",
+      "lien": "https://www.paysdelaloire.fr/paysdelaloire.fr/aidescanicule",
+      "source": "https://www.paysdelaloire.fr/paysdelaloire.fr/aidescanicule",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "www-vendee-fr-aide-departementale-transformation-produits-agricoles",
+      "titre": "Atelier de transformation à la ferme (Vendée)",
+      "organisme": "Département de la Vendée",
+      "resume": "Le Département aide les investissements des ateliers de transformation de produits agricoles : transformation, conditionnement, stockage, froid et vente, y compris la vente à la ferme. La demande se fait en ligne sur le portail des aides du Département.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "85"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vendee.fr/aide-departementale-transformation-produits-agricoles",
+      "source": "https://www.vendee.fr/aide-departementale-transformation-produits-agricoles",
+      "verifieLe": "2026-12-05"
+    }
+  ]
+}

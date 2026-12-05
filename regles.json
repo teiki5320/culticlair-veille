@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "misAJourLe": "2026-12-05",
+  "regles": [
+    {
+      "id": "msa-exoneration-jeune-agriculteur",
+      "titre": "Moins de cotisations MSA les 5 premières années",
+      "organisme": "MSA",
+      "resume": "Les jeunes chefs d'exploitation à titre principal paient moins de cotisations MSA pendant 5 ans, avec une réduction qui baisse chaque année. Il faut avoir eu entre 18 et 40 ans à ton affiliation (un an de plus par enfant à charge). Les cotisations de ta famille et de tes salariés ne sont pas concernées.",
+      "conditions": {"ageInstallationMax": 41, "anneesDepuisInstallationMax": 5, "activiteAgricole": true},
+      "montantTexte": "65 % la 1re année (4 089 € au plus), puis 55 %, 35 %, 25 % et 15 % la 5e année",
+      "lien": "https://www.msa.fr/lfp/installation/exoneration-jeune-agriculteur",
+      "source": "https://www.msa.fr/lfp/installation/exoneration-jeune-agriculteur",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "impots-abattement-jeune-agriculteur",
+      "titre": "Moins d'impôt sur le bénéfice des jeunes agriculteurs",
+      "organisme": "Impôts",
+      "resume": "Une part de ton bénéfice n'est pas imposée pendant 60 mois à partir de l'aide à l'installation. Il faut avoir touché la dotation jeunes agriculteurs et être au bénéfice réel (pas au micro-BA). En société, il faut détenir au moins 10 % des parts.",
+      "conditions": {"anneesDepuisInstallationMax": 5, "activiteAgricole": true},
+      "montantTexte": "L'année de l'aide : 100 % du bénéfice jusqu'à 50 700 € ; les autres années : 75 % jusqu'à 50 700 €",
+      "lien": "https://bofip.impots.gouv.fr/bofip/3117-PGP.html",
+      "source": "https://bofip.impots.gouv.fr/bofip/3117-PGP.html",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "impots-credit-impot-bio",
+      "titre": "Crédit d'impôt agriculture biologique",
+      "organisme": "Impôts",
+      "resume": "Un crédit d'impôt chaque année jusqu'en 2028 pour les fermes bio. Il faut qu'au moins 40 % de tes recettes viennent de l'agriculture biologique. Avec une aide à la conversion ou au maintien en bio, le total ne dépasse pas 5 000 € par an.",
+      "conditions": {"bio": true, "activiteAgricole": true},
+      "montantTexte": "4 500 € par an (cas général)",
+      "lien": "https://bofip.impots.gouv.fr/bofip/1585-PGP.html",
+      "source": "https://bofip.impots.gouv.fr/bofip/1585-PGP.html",
+      "verifieLe": "2026-12-05"
+    },
+    {
+      "id": "impots-credit-impot-remplacement-conge",
+      "titre": "Crédit d'impôt pour te faire remplacer pendant tes congés",
+      "organisme": "Impôts",
+      "resume": "Si tu paies quelqu'un pour te remplacer sur la ferme pendant un congé, une partie de la dépense revient en crédit d'impôt, jusqu'à 17 jours par an et jusqu'en 2027. Il faut que ta ferme demande ta présence chaque jour. Micro-BA ou réel, les deux comptent.",
+      "conditions": {"activiteAgricole": true},
+      "montantTexte": "60 % de la dépense (80 % en cas de maladie, d'accident du travail ou de formation)",
+      "lien": "https://bofip.impots.gouv.fr/bofip/1580-PGP.html",
+      "source": "https://bofip.impots.gouv.fr/bofip/1580-PGP.html",
+      "verifieLe": "2026-12-05"
+    }
+  ]
+}
