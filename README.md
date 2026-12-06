@@ -11,7 +11,7 @@ tirées de pages officielles.
 
 | Fichier | Ce qu'il contient | Qui le modifie |
 |---|---|---|
-| `aides.json` | Les aides ouvertes aux exploitations agricoles (France, Pays de la Loire, Vendée), avec leur page officielle | le robot, chaque semaine |
+| `aides.json` | Les aides ouvertes aux exploitations agricoles (toute la France : sites nationaux, régions, départements, agences de l'eau), avec leur page officielle | le robot, chaque semaine |
 | `regles.json` | Les réductions MSA et crédits d'impôts que l'appli compare au profil de la ferme | à la main seulement, relu par Jean |
 | `journal.md` | Ce qui a changé à chaque passage du robot | le robot |
 | `sources.md` | Les pages officielles que le robot lit | à la main (Jean peut la corriger) |

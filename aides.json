@@ -19,7 +19,94 @@
       "verifieLe": "2026-12-06"
     },
     {
-      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html",
+      "id": "agriculture-gouv-fr-gazole-non-routier-jusqua-35-centimes-par-litre-de-soutien-pour-les-agriculteurs-grace-aux-mesures",
+      "titre": "Aide au gazole non routier pour les agriculteurs",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "L'État rembourse 15 centimes par litre de gazole non routier acheté pour la ferme ; certains distributeurs ajoutent jusqu'à 20 centimes à la pompe du 1er novembre 2026 au 31 janvier 2027.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agriculture.gouv.fr/gazole-non-routier-jusqua-35-centimes-par-litre-de-soutien-pour-les-agriculteurs-grace-aux-mesures",
+      "source": "https://agriculture.gouv.fr/plan-durgence-agricole-casi",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "agriculture-gouv-fr-les-aides-surfaciques-au-developpement-rural",
+      "titre": "Aides bio, zones défavorisées et mesures agroenvironnementales",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Aides à la surface de la PAC : conversion à l'agriculture biologique, indemnité pour les fermes en zones défavorisées (montagne, piémont) et mesures agroenvironnementales pour changer de pratiques. Se renseigner auprès de la DDT(M) ou de la chambre d'agriculture.",
+      "themes": [
+        "bio",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://agriculture.gouv.fr/les-aides-surfaciques-au-developpement-rural",
+      "source": "https://agriculture.gouv.fr/pac-politique-agricole-commune",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r24",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r27",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r28",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r52",
       "titre": "Conseil pour changer de pratiques (dont pesticides)",
       "organisme": "Agence de l'eau Loire-Bretagne",
       "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau.",
@@ -37,7 +124,421 @@
       "verifieLe": "2026-12-06"
     },
     {
-      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html",
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r53",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r75",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r76",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r84",
+      "titre": "Conseil pour changer de pratiques (dont pesticides)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau finance un diagnostic ou du conseil, seul ou en groupe, pour changer de pratiques, par exemple réduire les pesticides. Seulement dans les secteurs prioritaires pour la qualité de l'eau. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r24",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r27",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r28",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r52",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r53",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r75",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r76",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr2-mesure-de-conversion-a-lagriculture-biologique-html-r84",
+      "titre": "Conversion bio et mesures agroenvironnementales",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau complète le financement des contrats de conversion à l'agriculture biologique et des mesures agroenvironnementales, jusqu'à 50 % des coûts éligibles. L'aide n'est pas automatique : elle dépend du budget de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "bio",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr2-mesure-de-conversion-a-lagriculture-biologique.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r24",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r27",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r28",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r52",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r53",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r75",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r76",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr3-paiements-pour-services-environnementaux-pse-html-r84",
+      "titre": "Paiements pour services environnementaux (eau)",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau paie les agriculteurs pour des pratiques qui protègent l'eau et la biodiversité (80 % de l'aide). Seulement dans un territoire couvert par un accord avec l'agence, et l'aide n'est pas automatique. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr3-paiements-pour-services-environnementaux-pse.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r24",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r27",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r28",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r52",
       "titre": "Matériel pour moins d'engrais et de pesticides",
       "organisme": "Agence de l'eau Loire-Bretagne",
       "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet.",
@@ -55,7 +556,136 @@
       "verifieLe": "2026-12-06"
     },
     {
-      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html",
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r53",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r75",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r76",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html-r84",
+      "titre": "Matériel pour moins d'engrais et de pesticides",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide à payer du matériel agricole qui réduit l'usage d'engrais et de produits phytosanitaires, ou les pollutions vers l'eau, au-delà de ce que la loi impose. L'aide n'est pas automatique : elle dépend des moyens de l'agence et de la priorité du projet. Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "materiel",
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r24",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement). Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r27",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement). Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r28",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement). Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r52",
       "titre": "Mise aux normes des élevages et économies d'eau",
       "organisme": "Agence de l'eau Loire-Bretagne",
       "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement).",
@@ -71,6 +701,2363 @@
       "dateLimite": null,
       "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
       "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r53",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement).",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r75",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement). Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r76",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement). Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html-r84",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement). Seulement pour les fermes du bassin Loire-Bretagne.",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aisne-com-votre-service-environnement-eau-agriculture-soutien-lagriculture",
+      "titre": "PRE'AD : investissements d'élevage et d'environnement (Aisne)",
+      "organisme": "Département de l'Aisne",
+      "resume": "Aides du Département aux investissements des élevages (performance, durabilité) et à ceux qui réduisent l'impact sur l'environnement et le climat. Le siège doit être dans l'Aisne.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "02"
+      },
+      "dateLimite": null,
+      "lien": "https://aisne.com/votre-service/environnement-eau-agriculture/soutien-lagriculture",
+      "source": "https://aisne.com/votre-service/environnement-eau-agriculture/soutien-lagriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "beeurope-grandest-fr-aides-appel-a-projets-feader-mesure-agro-environnementale-et-climatique-amelioration-du-potentiel-pollinisateur-des-abeilles-api",
+      "titre": "Abeilles : aide aux apiculteurs professionnels (Grand Est)",
+      "organisme": "Région Grand Est",
+      "resume": "Aide annuelle pour les apiculteurs professionnels d'au moins 72 colonies de production de miel qui suivent un cahier des charges favorable aux abeilles, par exemple 1 600 € pour 71 à 80 colonies, jusqu'à 10 000 € par an.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": "2027-01-29",
+      "lien": "https://beeurope.grandest.fr/aides/appel-a-projets-feader-mesure-agro-environnementale-et-climatique-amelioration-du-potentiel-pollinisateur-des-abeilles-api/",
+      "source": "https://beeurope.grandest.fr/aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "beeurope-grandest-fr-aides-appel-a-projets-feader-mesure-agro-environnementale-et-climatique-protection-des-races-menacees-de-disparition",
+      "titre": "Protéger une race menacée (Vosgienne, chèvre de Lorraine, trait ardennais)",
+      "organisme": "Région Grand Est",
+      "resume": "Aide annuelle de 200 € par animal (UGB) pour garder des vaches vosgiennes, des chèvres de Lorraine ou des chevaux de trait ardennais, jusqu'à 10 000 € par an. Un minimum d'animaux est demandé.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": "2027-01-29",
+      "lien": "https://beeurope.grandest.fr/aides/appel-a-projets-feader-mesure-agro-environnementale-et-climatique-protection-des-races-menacees-de-disparition/",
+      "source": "https://beeurope.grandest.fr/aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "beeurope-grandest-fr-aides-appel-a-projets-feader-programme-ambition-eleveurs-investissements-2026",
+      "titre": "Ambition Éleveurs : investissements dans les élevages (Grand Est)",
+      "organisme": "Région Grand Est",
+      "resume": "Aide de 30 % pour des bâtiments, du matériel, l'autonomie alimentaire, le climat ou la gestion de l'eau dans les exploitations de polyculture-élevage, après la phase de conseil du programme. Dépenses entre 30 000 € et 150 000 ou 250 000 €.",
+      "themes": [
+        "elevage",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://beeurope.grandest.fr/aides/appel-a-projets-feader-programme-ambition-eleveurs-investissements-2026/",
+      "source": "https://beeurope.grandest.fr/aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "cotesdarmor-fr-vos-services-aide-aux-economies-d-energie-autour-du-tank-lait",
+      "titre": "Économies d'énergie autour du tank à lait (Côtes-d'Armor)",
+      "organisme": "Département des Côtes-d'Armor",
+      "resume": "Le Département finance un pré-refroidisseur de lait ou un récupérateur de chaleur sur le tank, pour les projets de moins de 6 000 € HT : 40 % de l'aide, 50 % pour les jeunes agriculteurs. Il faut respecter quelques critères (signe de qualité, normes environnementales, pas d'OGM).",
+      "themes": [
+        "energie",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "22"
+      },
+      "dateLimite": null,
+      "lien": "https://cotesdarmor.fr/vos-services/aide-aux-economies-d-energie-autour-du-tank-lait",
+      "source": "https://www.cotesdarmor.fr/vos-services/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "cotesdarmor-fr-vos-services-aide-la-modernisation-des-batiments-agricoles",
+      "titre": "Aide à la modernisation des bâtiments agricoles (Côtes-d'Armor)",
+      "organisme": "Département des Côtes-d'Armor",
+      "resume": "Le Département aide les investissements de production, de transformation, de stockage ou de vente des produits de la ferme. Pour les jeunes agriculteurs, les petites filières (lapin, apiculture), le bœuf, le mouton, le veau et les porcs Label Rouge ou bio.",
+      "themes": [
+        "batiments",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "22"
+      },
+      "dateLimite": null,
+      "lien": "https://cotesdarmor.fr/vos-services/aide-la-modernisation-des-batiments-agricoles",
+      "source": "https://www.cotesdarmor.fr/vos-services/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "cotesdarmor-fr-vos-services-aide-la-transformation-la-ferme",
+      "titre": "Aide à la transformation à la ferme (Côtes-d'Armor)",
+      "organisme": "Département des Côtes-d'Armor",
+      "resume": "Le Département aide à construire et équiper un atelier pour transformer et vendre les produits de la ferme : 25 % des dépenses, jusqu'à 35 % pour les jeunes agriculteurs ou un signe de qualité, avec un minimum de 7 500 € HT de dépenses et un plafond de 20 000 € sur 3 ans.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "22"
+      },
+      "dateLimite": null,
+      "lien": "https://cotesdarmor.fr/vos-services/aide-la-transformation-la-ferme",
+      "source": "https://www.cotesdarmor.fr/vos-services/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "cotesdarmor-fr-vos-services-aides-aux-agriculteurs-en-difficulte",
+      "titre": "Aide aux agriculteurs en difficulté (Côtes-d'Armor)",
+      "organisme": "Département des Côtes-d'Armor",
+      "resume": "Une aide exceptionnelle de 3 500 € ou 5 000 €, étudiée au cas par cas, pour les agriculteurs en difficulté financière qui ont un plan de redressement de leur exploitation.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "22"
+      },
+      "dateLimite": null,
+      "lien": "https://cotesdarmor.fr/vos-services/aides-aux-agriculteurs-en-difficulte",
+      "source": "https://www.cotesdarmor.fr/vos-services/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "demarches-dordogne-fr-guides-des-aides-dgatd-dde-aides-agriculture",
+      "titre": "Aide à l'investissement agricole",
+      "organisme": "Département de la Dordogne",
+      "resume": "Aide pour les investissements des exploitations (élevage, cultures, circuits courts, projet innovant) : de 25 à 40 % de la dépense, plafonnée à 7 500 € par dossier. Dossier à déposer toute l'année.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://demarches.dordogne.fr/guides-des-aides/dgatd/dde/aides-agriculture/",
+      "source": "https://demarches.dordogne.fr/guides-des-aides/dgatd/dde/aides-agriculture/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "eau-grandsudouest-fr-aides-financieres-agriculture-accompagnement-filieres-agricoles-r75",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Adour-Garonne)",
+      "organisme": "Agence de l'eau Adour-Garonne",
+      "resume": "L'agence finance le conseil, la formation, le matériel, la mise aux normes des bâtiments d'élevage, la conversion bio et les mesures agroenvironnementales pour réduire les pollutions agricoles, surtout autour des captages d'eau potable. Seulement pour les fermes du bassin Adour-Garonne.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles",
+      "source": "https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "eau-grandsudouest-fr-aides-financieres-agriculture-accompagnement-filieres-agricoles-r76",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Adour-Garonne)",
+      "organisme": "Agence de l'eau Adour-Garonne",
+      "resume": "L'agence finance le conseil, la formation, le matériel, la mise aux normes des bâtiments d'élevage, la conversion bio et les mesures agroenvironnementales pour réduire les pollutions agricoles, surtout autour des captages d'eau potable. Seulement pour les fermes du bassin Adour-Garonne.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles",
+      "source": "https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "eau-grandsudouest-fr-aides-financieres-agriculture-accompagnement-filieres-agricoles-r84",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Adour-Garonne)",
+      "organisme": "Agence de l'eau Adour-Garonne",
+      "resume": "L'agence finance le conseil, la formation, le matériel, la mise aux normes des bâtiments d'élevage, la conversion bio et les mesures agroenvironnementales pour réduire les pollutions agricoles, surtout autour des captages d'eau potable. Seulement pour les fermes du bassin Adour-Garonne.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles",
+      "source": "https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif1091",
+      "titre": "Semer ou ressemer ses prairies après la canicule 2026",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Prend en charge 30 % des semences (50 % pour la luzerne ou les fermes installées depuis moins de 5 ans) pour semer ou ressemer des prairies, jusqu'à 2 500 €. Pour les éleveurs, 5 hectares au minimum.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": "2027-04-30",
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif1091",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif1092",
+      "titre": "Bâtiments d'élevage et grandes chaleurs (ABEC)",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Subvention de 25 % (30 % pour les fermes installées depuis moins de 5 ans) pour de la ventilation, du refroidissement ou des capteurs dans les bâtiments d'élevage, pour des dépenses de 5 000 à 30 000 €.",
+      "themes": [
+        "batiments",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": "2027-04-30",
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif1092",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif1093",
+      "titre": "Frais financiers des prêts réaménagés après la canicule 2026",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Prend en charge 50 % des frais financiers d'un report ou d'un réaménagement de prêt décidé depuis le 15 août 2026, jusqu'à 5 000 € (7 000 € pour les fermes installées depuis moins de 5 ans).",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": "2027-04-30",
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif1093",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif501",
+      "titre": "Aide Certif : première année en bio ou sous label de qualité",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Prend en charge 80 % des frais de contrôle et de certification (bio, AOP, IGP, Label rouge…) pendant 5 ans, jusqu'à 3 000 € HT par ferme et par an.",
+      "themes": [
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif501",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif829",
+      "titre": "Pass'Agri filières : investissements à la ferme",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Subvention de 25 à 35 % (plus 20 % pour les jeunes ou nouveaux installés) pour du matériel de production, de transformation, de services ou d'accueil à la ferme. Dépenses plafonnées à 30 000 € HT sur trois ans.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif829",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif833",
+      "titre": "Aide à l'installation agricole sans dotation jeune agriculteur (ARSI)",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Subvention de 9 000 à 12 000 € pour les porteurs de projet d'installation qui ne touchent pas la dotation jeunes agriculteurs et ont fait le parcours d'installation.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif833",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "guide-aides-hautsdefrance-fr-dispositif938",
+      "titre": "Prêt à taux réduit pour un projet agricole",
+      "organisme": "Région Hauts-de-France",
+      "resume": "Prêt égal à 20 % de l'investissement (de 16 000 à 500 000 €), à taux réduit pouvant aller jusqu'à 0 %, pour des projets d'au moins 80 000 € HT : bâtiments d'élevage, serres, matériel.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://guide-aides.hautsdefrance.fr/dispositif938",
+      "source": "https://guide-aides.hautsdefrance.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "haute-marne-fr-wp-content-uploads-2026-01-cd52-251212-03-fiche08-rglt-diversification-1prod-primaire-pdf",
+      "titre": "Moderniser son atelier de production agricole (Haute-Marne)",
+      "organisme": "Département de la Haute-Marne",
+      "resume": "Aide du Département pour développer et moderniser les outils de production primaire des exploitations agricoles.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://haute-marne.fr/wp-content/uploads/2026/01/CD52_251212_03_fiche08_rglt_diversification_1prod-primaire.pdf",
+      "source": "https://haute-marne.fr/accueil/vous-et-nous/guide-des-aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "haute-marne-fr-wp-content-uploads-2026-01-cd52-251212-04-fiche09-rglt-diversification-2transfo-pdf",
+      "titre": "Diversifier son exploitation : transformation et vente (Haute-Marne)",
+      "organisme": "Département de la Haute-Marne",
+      "resume": "Aide du Département pour développer et moderniser des activités de diversification et de transformation à la ferme.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://haute-marne.fr/wp-content/uploads/2026/01/CD52_251212_04_fiche09_rglt_diversification_2transfo.pdf",
+      "source": "https://haute-marne.fr/accueil/vous-et-nous/guide-des-aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "haute-marne-fr-wp-content-uploads-2026-01-cd52-251212-05-fiche10-rglt-secu-ress-eau-maraich-pdf",
+      "titre": "Sécuriser l'eau en maraîchage et arboriculture (Haute-Marne)",
+      "organisme": "Département de la Haute-Marne",
+      "resume": "Aide du Département pour sécuriser la ressource en eau des productions maraîchères et fruitières.",
+      "themes": [
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://haute-marne.fr/wp-content/uploads/2026/01/CD52_251212_05_fiche10_rglt_secu_ress_eau_maraich.pdf",
+      "source": "https://haute-marne.fr/accueil/vous-et-nous/guide-des-aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "haute-marne-fr-wp-content-uploads-2026-08-125367-annexe-loup-delib-pdf",
+      "titre": "Plan de soutien contre les attaques de loup (Haute-Marne)",
+      "organisme": "Département de la Haute-Marne",
+      "resume": "Aide du Département aux éleveurs pour se protéger de la prédation du loup.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://haute-marne.fr/wp-content/uploads/2026/08/125367_annexe-loup-delib.pdf",
+      "source": "https://haute-marne.fr/accueil/vous-et-nous/guide-des-aides/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "la-charente-maritime-fr-fiches-aides-aide-linstallation-en-agriculture",
+      "titre": "Aide à l'installation en agriculture",
+      "organisme": "Département de la Charente-Maritime",
+      "resume": "Subvention de 3 000 à 12 000 € pour les agriculteurs installés depuis moins de 3 ans, pour un investissement de 15 000 à 400 000 €, dans certaines productions (élevage, maraîchage, bio, apiculture...).",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "17"
+      },
+      "dateLimite": null,
+      "lien": "https://la.charente-maritime.fr/fiches-aides/aide-linstallation-en-agriculture",
+      "source": "https://la.charente-maritime.fr/vos-demarches/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "la-charente-maritime-fr-fiches-aides-restructuration-parcellaire-et-etude-dimpact-liees-lamenagement-foncier",
+      "titre": "Restructuration parcellaire liée à l'aménagement foncier",
+      "organisme": "Département de la Charente-Maritime",
+      "resume": "Aide pour les exploitants touchés par un projet d'aménagement foncier agricole ou forestier : redistribution des parcelles et étude d'impact prises en charge par le Département.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "17"
+      },
+      "dateLimite": null,
+      "lien": "https://la.charente-maritime.fr/fiches-aides/restructuration-parcellaire-et-etude-dimpact-liees-lamenagement-foncier",
+      "source": "https://la.charente-maritime.fr/vos-demarches/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "lamayenne-fr-may-aides-accompagnement-global-linstallation",
+      "titre": "Accompagnement global à l'installation (Mayenne)",
+      "organisme": "Département de la Mayenne",
+      "resume": "Le Département paie 80 % d'un stage de 21 heures, d'un diagnostic après installation et d'un suivi personnalisé pour les jeunes agriculteurs qui s'installent en Mayenne.",
+      "themes": [
+        "installation",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "53"
+      },
+      "dateLimite": "2028-03-31",
+      "lien": "https://lamayenne.fr/may-aides/accompagnement-global-linstallation",
+      "source": "https://lamayenne.fr/may-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "lamayenne-fr-may-aides-aide-la-realisation-dun-stage-de-parrainage-ou-stage-entreprendre-en-agriculture-paysanne",
+      "titre": "Stage de parrainage ou « Entreprendre en agriculture paysanne » (Mayenne)",
+      "organisme": "Département de la Mayenne",
+      "resume": "Une aide de 300 € par mois (1 à 8 mois) pendant un stage de parrainage chez un agriculteur de la Mayenne, pour un porteur de projet de moins de 45 ans.",
+      "themes": [
+        "installation",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "53"
+      },
+      "dateLimite": "2028-03-31",
+      "lien": "https://lamayenne.fr/may-aides/aide-la-realisation-dun-stage-de-parrainage-ou-stage-entreprendre-en-agriculture-paysanne",
+      "source": "https://lamayenne.fr/may-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-economie-et-emploi-accompagnement-individuel-pre-installation-etude-economique",
+      "titre": "Étude économique avant installation",
+      "organisme": "Région Nouvelle-Aquitaine",
+      "resume": "Prise en charge d'une étude économique réalisée par un prestataire agréé pour les personnes qui préparent une installation agricole. Utilisable une seule fois.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/accompagnement-individuel-pre-installation-etude-economique",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-economie-et-emploi-aide-la-reorientation-des-exploitations-viticoles",
+      "titre": "Réorientation des exploitations viticoles",
+      "organisme": "Région Nouvelle-Aquitaine",
+      "resume": "Aide aux exploitations viticoles qui arrachent de la vigne pour se diversifier en autres cultures (plants, palissage, protection contre le gel, matériel). Taux de base de 40 %, jusqu'à 60 % avec une démarche bio.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/aide-la-reorientation-des-exploitations-viticoles",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-economie-et-emploi-installation-dotation-nouveaux-et-jeunes-agriculteurs-dnja",
+      "titre": "Dotation Nouveaux et Jeunes Agriculteurs (DNJA)",
+      "organisme": "Région Nouvelle-Aquitaine",
+      "resume": "Aide forfaitaire au démarrage pour les personnes de 18 à 54 ans qui s'installent comme chef d'exploitation : une partie pour la trésorerie (jeunes agriculteurs) et une partie pour l'outil de production.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/installation-dotation-nouveaux-et-jeunes-agriculteurs-dnja",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-economie-et-emploi-installation-en-saliculture",
+      "titre": "Installation en saliculture",
+      "organisme": "Région Nouvelle-Aquitaine",
+      "resume": "Aide forfaitaire pour les sauniers qui s'installent avec un projet artisanal viable (17 000 €, plus 5 500 € hors cadre familial).",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/installation-en-saliculture",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-economie-et-emploi-installation-pret-dhonneur-initiative-nouvelle-aquitaine",
+      "titre": "Prêt d'honneur à l'installation (Initiative Nouvelle-Aquitaine)",
+      "organisme": "Initiative Nouvelle-Aquitaine",
+      "resume": "Prêt à taux zéro de 5 000 à 20 000 € par personne pour créer ou reprendre une exploitation agricole, remboursable sur 3 à 7 ans, avec un prêt bancaire au moins équivalent.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": null,
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/installation-pret-dhonneur-initiative-nouvelle-aquitaine",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-transition-energetique-et-ecologique-fonds-canicule-elevage",
+      "titre": "Fonds canicule élevage",
+      "organisme": "Région Nouvelle-Aquitaine",
+      "resume": "Aide aux éleveurs pour acheter du matériel qui protège les animaux de la canicule (abreuvement, ventilation, refroidissement, protection thermique des bâtiments, investissements apicoles). Dépenses de 5 000 à 25 000 € HT.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": "2027-01-28",
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/transition-energetique-et-ecologique/fonds-canicule-elevage",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "les-aides-nouvelle-aquitaine-fr-transition-energetique-et-ecologique-pcae-plan-vegetal-environnement-pve",
+      "titre": "Plan Végétal Environnement (PVE+)",
+      "organisme": "Région Nouvelle-Aquitaine",
+      "resume": "Aide de 30 % (10 % de plus en bio) pour acheter du matériel qui réduit les pesticides, les engrais azotés ou l'eau, en maraîchage, fleurs, pépinières, petits fruits, plantes aromatiques et houblon. Dépenses de 5 000 à 200 000 € HT.",
+      "themes": [
+        "materiel",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": "2027-01-29",
+      "lien": "https://les-aides.nouvelle-aquitaine.fr/transition-energetique-et-ecologique/pcae-plan-vegetal-environnement-pve",
+      "source": "https://les-aides.nouvelle-aquitaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "mesdemarches-gers-fr-aide-a-linstallation-dotation-nouvel-agriculteur-dna",
+      "titre": "Aide à l'installation (Dotation nouvel agriculteur)",
+      "organisme": "Département du Gers",
+      "resume": "Forfait de 1 500 € (3 000 € en bio) pour les bénéficiaires de la Dotation nouvel agriculteur de la Région qui s'installent dans le Gers.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://mesdemarches.gers.fr/aide-a-linstallation-dotation-nouvel-agriculteur-dna/",
+      "source": "https://mesdemarches.gers.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "mesdemarches-gers-fr-aide-a-linvestissement-pass-petit-investissement",
+      "titre": "Pass petit investissement",
+      "organisme": "Département du Gers",
+      "resume": "Forfait de 10 % (20 % en bio) du montant retenu par la Région pour les bénéficiaires du Pass petits investissements dont l'exploitation est dans le Gers.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://mesdemarches.gers.fr/aide-a-linvestissement-pass-petit-investissement/",
+      "source": "https://mesdemarches.gers.fr/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "nievre-fr-cadre-de-vie-amenagement-developpement-territoires-agriculture-alimentation-espace-rural-agriculture",
+      "titre": "Contrat de projet individuel (Nièvre)",
+      "organisme": "Département de la Nièvre",
+      "resume": "Aide aux exploitations de la Nièvre pour adapter leur ferme (valeur ajoutée, contraintes environnementales, circuits courts) et la rendre transmissible. Le Département cofinance aussi les investissements d'élevage, de diversification et d'agroécologie.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "58"
+      },
+      "dateLimite": null,
+      "lien": "https://nievre.fr/cadre-de-vie/amenagement-developpement-territoires/agriculture-alimentation-espace-rural/agriculture/",
+      "source": "https://nievre.fr/cadre-de-vie/amenagement-developpement-territoires/agriculture-alimentation-espace-rural/agriculture/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "var-fr-fr-l-engagement-aupr-c3-a8s-des-fili-c3-a8res-agricoles-et-foresti-c3-a8res-de-niche",
+      "titre": "Aides aux filières agricoles de niche (pastoralisme, mimosa, installation)",
+      "organisme": "Département du Var",
+      "resume": "Aides du Département aux petits équipements des éleveurs et bergers, aux investissements de la filière feuillage et mimosa, et à l'accompagnement des nouveaux exploitants installés hors dotation jeune agriculteur.",
+      "themes": [
+        "elevage",
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "83"
+      },
+      "dateLimite": null,
+      "lien": "https://var.fr/fr/l-engagement-aupr%C3%A8s-des-fili%C3%A8res-agricoles-et-foresti%C3%A8res-de-niche",
+      "source": "https://var.fr/fr/l-engagement-aupr%C3%A8s-des-fili%C3%A8res-agricoles-et-foresti%C3%A8res-de-niche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-allier-fr-aide-171-1151-les-aides-htm",
+      "titre": "Achat de cheptel à l'installation",
+      "organisme": "Département de l'Allier",
+      "resume": "Aide forfaitaire à l'achat de vaches, génisses, brebis ou agnelles pour les jeunes agriculteurs qui s'installent avec la dotation jeune agriculteur dans l'Allier et reprennent ou constituent un cheptel allaitant ou ovin viande.",
+      "themes": [
+        "installation",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "03"
+      },
+      "dateLimite": null,
+      "lien": "https://www.allier.fr/aide/171/1151-les-aides.htm",
+      "source": "https://www.allier.fr/1151-les-aides.htm",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-accompagner-les-exploitations-dans-la-transition-ecologique",
+      "titre": "Conseils stratégiques pour les exploitations",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Finance 80 % d'un conseil (diagnostic, transition, conversion bio, bas carbone) choisi auprès d'un organisme habilité, jusqu'à 1 500 à 1 900 € par prestation, ainsi que des conseils pour l'engraissement des bovins.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2027-12-31",
+      "lien": "https://www.bourgognefranchecomte.fr/accompagner-les-exploitations-dans-la-transition-ecologique",
+      "source": "https://www.bourgognefranchecomte.fr/accompagner-les-exploitations-dans-la-transition-ecologique",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-node-281",
+      "titre": "Qualification en agriculture biologique",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Aide les exploitants (légumes, fruits, plantes aromatiques, noix, apiculture et transformation à la ferme hors vin) à développer et maintenir leur qualification bio.",
+      "themes": [
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bourgognefranchecomte.fr/node/281",
+      "source": "https://www.bourgognefranchecomte.fr/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-node-3605",
+      "titre": "Pastoralisme sur le Massif du Jura",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Finance à 50 % la réouverture de terrains, les clôtures, les passages canadiens et la récupération d'eau de pluie pour les éleveurs et groupements pastoraux du Massif du Jura (hors Ain).",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2027-12-31",
+      "lien": "https://www.bourgognefranchecomte.fr/node/3605",
+      "source": "https://www.bourgognefranchecomte.fr/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-node-3875",
+      "titre": "Petits équipements pour l'agriculture",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Finance l'achat de petits équipements pour les cultures, l'élevage ou la transformation à la ferme, pour les agriculteurs dont le siège est en Bourgogne-Franche-Comté. Taux de 20 % (25 % pour les installés depuis moins de 5 ans ou les ateliers bio), dépense plafonnée à 10 000 € HT.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2027-06-30",
+      "lien": "https://www.bourgognefranchecomte.fr/node/3875",
+      "source": "https://www.bourgognefranchecomte.fr/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-node-3948",
+      "titre": "Engraissement de bovins",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Aide forfaitaire annuelle (2 000 à 4 000 €) aux exploitations qui lancent ou développent l'engraissement de bovins, avec un contrat de production et un audit. Dans la limite des budgets disponibles.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bourgognefranchecomte.fr/node/3948",
+      "source": "https://www.bourgognefranchecomte.fr/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-node-3981",
+      "titre": "Achat de reproducteurs ovins",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Aide forfaitaire à l'achat de béliers et d'agnelles qualifiés pour les éleveurs d'ovins : 150 € par bélier, 50 € par agnelle, de 300 € à 5 000 € par an.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2027-12-31",
+      "lien": "https://www.bourgognefranchecomte.fr/node/3981",
+      "source": "https://www.bourgognefranchecomte.fr/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-bourgognefranchecomte-fr-node-4389",
+      "titre": "Aide aux exploitations touchées par la dermatose nodulaire contagieuse",
+      "organisme": "Région Bourgogne-Franche-Comté",
+      "resume": "Aide forfaitaire de 300 € par bovin abattu puis remplacé (400 € pour un jeune agriculteur ou nouvel installé) pour les éleveurs allaitants dont le troupeau a été abattu à cause de la maladie.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2027-12-31",
+      "lien": "https://www.bourgognefranchecomte.fr/node/4389",
+      "source": "https://www.bourgognefranchecomte.fr/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-calvados-fr-contents-fiche-fiches-aide-services-aide-pour-la-communication-et-la-html",
+      "titre": "Supports de vente, site internet et événements à la ferme (Calvados)",
+      "organisme": "Département du Calvados",
+      "resume": "Le Département paie 30 % des dépenses de communication et d'événements à la ferme, avec une aide de 5 000 € au plus.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "14"
+      },
+      "dateLimite": null,
+      "lien": "https://www.calvados.fr/contents/fiche/fiches-aide--services/aide-pour-la-communication-et-la.html",
+      "source": "https://www.calvados.fr/accueil/le-departement/routes-environnement--territoire/agriculture--activites-maritimes/le-departement-au-plus-pres-des.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-calvados-fr-contents-fiche-fiches-aide-services-aide-pour-un-projet-agricole-inf-html",
+      "titre": "Aide pour un projet agricole de moins de 10 000 € (Calvados)",
+      "organisme": "Département du Calvados",
+      "resume": "Le Département aide les petits investissements (entre 1 000 € et moins de 10 000 € HT) : 40 %, et 60 % pour les fermes bio ou HVE. Une aide par an et par agriculteur ; on n'achète qu'après l'accord du Département.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "14"
+      },
+      "dateLimite": null,
+      "lien": "https://www.calvados.fr/contents/fiche/fiches-aide--services/aide-pour-un-projet-agricole-inf.html",
+      "source": "https://www.calvados.fr/accueil/le-departement/routes-environnement--territoire/agriculture--activites-maritimes/le-departement-au-plus-pres-des.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-centre-valdeloire-fr-le-guide-des-aides-de-la-region-centre-val-de-loire-accompagnement-des-entreprises-agricoles-volets",
+      "titre": "Accompagnement des fermes en situation de fragilité (Centre-Val de Loire)",
+      "organisme": "Région Centre-Val de Loire",
+      "resume": "La Région finance un accompagnement technique et économique individuel pour les fermes fragilisées, en crise ou non.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-val-de-loire/accompagnement-des-entreprises-agricoles-volets",
+      "source": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-val-de-loire",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-centre-valdeloire-fr-le-guide-des-aides-de-la-region-centre-val-de-loire-installation-des-nouveaux-agriculteurs",
+      "titre": "Dotation nouveaux agriculteurs (Centre-Val de Loire)",
+      "organisme": "Région Centre-Val de Loire",
+      "resume": "Une aide au démarrage de 9 000 € (plus 3 000 € pour un suivi après installation) pour les agriculteurs de 41 à 50 ans qui s'installent pour la première fois en élevage et/ou en bio. Les moins de 41 ans relèvent de la dotation jeune agriculteur.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-val-de-loire/installation-des-nouveaux-agriculteurs",
+      "source": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-val-de-loire/installation-des-nouveaux-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-cg971-fr-amenagement-cadre-de-vie-agriculture-peche",
+      "titre": "Travaux de voirie agricole",
+      "organisme": "Département de la Guadeloupe",
+      "resume": "Complément de financement, en plus du FEADER, pour des travaux de voirie utiles à l'exploitation agricole, pour des agriculteurs en difficulté structurelle d'accès.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "971"
+      },
+      "dateLimite": null,
+      "lien": "https://www.cg971.fr/amenagement-cadre-de-vie/agriculture-peche/",
+      "source": "https://www.cg971.fr/amenagement-cadre-de-vie/agriculture-peche/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-correze-fr-nos-missions-developpement-des-territoires-le-soutien-aux-territoires-les-aides-agricoles",
+      "titre": "Aides agricoles du Département de la Corrèze",
+      "organisme": "Département de la Corrèze",
+      "resume": "Aide aux investissements des exploitations agricoles pour renforcer leur compétitivité et préserver l'élevage. La demande se fait après les achats, sur factures payées.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "19"
+      },
+      "dateLimite": null,
+      "lien": "https://www.correze.fr/nos-missions/developpement-des-territoires/le-soutien-aux-territoires/les-aides-agricoles",
+      "source": "https://www.correze.fr/nos-missions/developpement-des-territoires/le-soutien-aux-territoires/les-aides-agricoles",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement06-fr-guide-des-aides-aide-linvestissement-et-la-modernisation-des-exploitations-aime",
+      "titre": "Aide à l'investissement et à la modernisation des exploitations (AIME)",
+      "organisme": "Département des Alpes-Maritimes",
+      "resume": "Aide du Département à l'investissement et à la modernisation des exploitations agricoles (notice en vigueur depuis le 1er mars 2026).",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "06"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement06.fr/guide-des-aides/aide-linvestissement-et-la-modernisation-des-exploitations-aime",
+      "source": "https://www.departement06.fr/aides-au-secteur-economique-et-touristique/agriculture-2739.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement13-fr-en-actions-agriculture-peche-aide-departementale-en-matiere-de-sante-animale",
+      "titre": "Santé animale",
+      "organisme": "Département des Bouches-du-Rhône",
+      "resume": "Aide à l'investissement en biosécurité dans les élevages et prise en charge partielle des actes de prophylaxie obligatoire (vétérinaire et analyses).",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "13"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement13.fr/en-actions/agriculture-peche/aide-departementale-en-matiere-de-sante-animale",
+      "source": "https://departement13.fr/en-actions/agriculture-peche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement13-fr-en-actions-agriculture-peche-aide-linstallation-agro-ecologique",
+      "titre": "Installation agro-écologique",
+      "organisme": "Département des Bouches-du-Rhône",
+      "resume": "Aide de trésorerie de 10 000 € (installation à titre principal) ou 5 000 € (à titre secondaire) pour les bénéficiaires de la dotation jeune agriculteur qui montent un projet agro-écologique.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "13"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement13.fr/en-actions/agriculture-peche/aide-linstallation-agro-ecologique",
+      "source": "https://departement13.fr/en-actions/agriculture-peche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement13-fr-en-actions-agriculture-peche-aide-linvestissement-dans-les-exploitations-agricoles-pour-le",
+      "titre": "Investissement en agriculture biologique",
+      "organisme": "Département des Bouches-du-Rhône",
+      "resume": "Aide pour du matériel de production bio ou en conversion : 40 % d'un investissement plafonné à 50 000 € HT (20 000 € au plus) ; 20 % jusqu'à 10 000 € pour augmenter la puissance de traction.",
+      "themes": [
+        "bio",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "13"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement13.fr/en-actions/agriculture-peche/aide-linvestissement-dans-les-exploitations-agricoles-pour-le",
+      "source": "https://departement13.fr/en-actions/agriculture-peche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement13-fr-en-actions-agriculture-peche-aide-linvestissement-en-faveur-de-la-diversification-agrotouristique",
+      "titre": "Diversification agrotouristique des exploitations",
+      "organisme": "Département des Bouches-du-Rhône",
+      "resume": "Aide à l'investissement pour créer un hébergement touristique, un point de vente directe, un atelier de transformation à la ferme ou des équipements de loisirs. Pour les agriculteurs à titre principal ; l'activité doit rester un complément.",
+      "themes": [
+        "autres",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "13"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement13.fr/en-actions/agriculture-peche/aide-linvestissement-en-faveur-de-la-diversification-agrotouristique",
+      "source": "https://departement13.fr/en-actions/agriculture-peche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement13-fr-en-actions-agriculture-peche-aide-linvestissement-pour-les-agriculteurs-installes-depuis-moins-de",
+      "titre": "Investissement des agriculteurs installés depuis moins de 5 ans",
+      "organisme": "Département des Bouches-du-Rhône",
+      "resume": "Aide pour du matériel agricole, des pratiques respectueuses de l'environnement ou de meilleures conditions de travail : 40 % d'un projet plafonné à 50 000 € HT, soit 20 000 € au plus. Pour les exploitants affiliés à la MSA installés depuis moins de 5 ans.",
+      "themes": [
+        "installation",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "13"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement13.fr/en-actions/agriculture-peche/aide-linvestissement-pour-les-agriculteurs-installes-depuis-moins-de",
+      "source": "https://departement13.fr/en-actions/agriculture-peche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement13-fr-en-actions-agriculture-peche-le-fonds-departemental-de-gestion-de-lespace-rural-fdger",
+      "titre": "Fonds départemental de gestion de l'espace rural (FDGER)",
+      "organisme": "Département des Bouches-du-Rhône",
+      "resume": "Prise en charge de 40 à 80 % de la remise en état de terres abandonnées et d'aménagements sylvo-pastoraux (haies, murets en pierre sèche, fossés) pour installer ou développer un élevage extensif.",
+      "themes": [
+        "elevage",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "13"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement13.fr/en-actions/agriculture-peche/le-fonds-departemental-de-gestion-de-lespace-rural-fdger",
+      "source": "https://departement13.fr/en-actions/agriculture-peche",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement41-fr-au-quotidien-environnement-etre-accompagne-environnement-arbres-et-haies-41-plantons-pour-demain",
+      "titre": "Arbres et haies 41 (Loir-et-Cher)",
+      "organisme": "Département de Loir-et-Cher",
+      "resume": "Le Département paie des arbres, haies champêtres et bosquets, avec un taux plus élevé pour les agriculteurs en élevage. L'appel 2027 ouvre le 11 janvier 2027 et se termine le 2 avril 2027.",
+      "themes": [
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "41"
+      },
+      "dateLimite": "2027-04-02",
+      "lien": "https://www.departement41.fr/au-quotidien/environnement/etre-accompagne-environnement/arbres-et-haies-41-plantons-pour-demain/",
+      "source": "https://www.departement41.fr/au-quotidien/environnement/etre-accompagne-environnement/arbres-et-haies-41-plantons-pour-demain/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-departement974-fr-aide-aide-les-aides-feader-fonds-europeen-agricole-pour-developpement-rural",
+      "titre": "Aides FEADER aux agriculteurs de La Réunion",
+      "organisme": "Département de La Réunion",
+      "resume": "Aides européennes FEADER 2023-2027 gérées par le Département, demandées en ligne sur le portail Euro-PAC.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "974"
+      },
+      "dateLimite": null,
+      "lien": "https://www.departement974.fr/aide/aide-les-aides-feader-fonds-europeen-agricole-pour-developpement-rural",
+      "source": "https://www.departement974.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-deux-sevres-fr-services-en-ligne-aides-et-subventions-guide-des-aides-cads-bocages-et-vergers",
+      "titre": "Haies et bocages (CADS)",
+      "organisme": "Département des Deux-Sèvres",
+      "resume": "Aide pour planter ou restaurer des haies, bosquets et arbres d'alignement, ouverte notamment aux agriculteurs (60 % des dépenses, avec plafond par mètre de haie).",
+      "themes": [
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "79"
+      },
+      "dateLimite": null,
+      "lien": "https://www.deux-sevres.fr/services-en-ligne/aides-et-subventions/guide-des-aides/cads-bocages-et-vergers",
+      "source": "https://www.deux-sevres.fr/services-en-ligne/aides-et-subventions/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-deux-sevres-fr-services-en-ligne-aides-et-subventions-guide-des-aides-cads-maraichage",
+      "titre": "Investissements en maraîchage (CADS)",
+      "organisme": "Département des Deux-Sèvres",
+      "resume": "Aide aux investissements des exploitations qui produisent des légumes pour l'alimentation, afin de développer la filière dans le département.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "79"
+      },
+      "dateLimite": null,
+      "lien": "https://www.deux-sevres.fr/services-en-ligne/aides-et-subventions/guide-des-aides/cads-maraichage",
+      "source": "https://www.deux-sevres.fr/services-en-ligne/aides-et-subventions/guide-des-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-artois-picardie-fr-cibles-agriculteur-r32",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Artois-Picardie)",
+      "organisme": "Agence de l'eau Artois-Picardie",
+      "resume": "Espace de l'agence de l'eau pour les agriculteurs : aides du programme 2025-2030 selon les actions, et programme de maintien de l'agriculture en zones humides. Seulement pour les fermes du bassin Artois-Picardie.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-artois-picardie.fr/cibles/agriculteur",
+      "source": "https://www.eau-artois-picardie.fr/cibles/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-rhin-meuse-fr-accueil-nos-priorites-face-au-changement-climatique-reduction-des-pollutions-agricoles-r44",
+      "titre": "Aides de l'agence de l'eau pour réduire les pollutions agricoles (Rhin-Meuse)",
+      "organisme": "Agence de l'eau Rhin-Meuse",
+      "resume": "L'agence finance des études, du matériel et des mesures agroenvironnementales pour changer de pratiques, des paiements pour services environnementaux, des filières à faible impact sur l'eau et la gestion des effluents d'élevage. Seulement pour les fermes du bassin Rhin-Meuse.",
+      "themes": [
+        "eau",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-rhin-meuse.fr/accueil/nos-priorites-face-au-changement-climatique/reduction-des-pollutions-agricoles",
+      "source": "https://www.eau-rhin-meuse.fr/index.php/nos-aides",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-seine-normandie-fr-agriculteurs-aides-financieres-du-programme-eau-climat-biodiversite-r11",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Seine-Normandie)",
+      "organisme": "Agence de l'eau Seine-Normandie",
+      "resume": "L'agence finance, de 80 à 100 % selon l'aide, la conversion bio, les mesures agroenvironnementales, le conseil, les haies, l'agroforesterie, les cultures à faible usage d'intrants et des économies d'eau. Les demandes sont suspendues du 30 septembre 2026 à mi-janvier 2027.",
+      "themes": [
+        "eau",
+        "bio",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "11"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite",
+      "source": "https://www.eau-seine-normandie.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-seine-normandie-fr-agriculteurs-aides-financieres-du-programme-eau-climat-biodiversite-r24",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Seine-Normandie)",
+      "organisme": "Agence de l'eau Seine-Normandie",
+      "resume": "L'agence finance, de 80 à 100 % selon l'aide, la conversion bio, les mesures agroenvironnementales, le conseil, les haies, l'agroforesterie, les cultures à faible usage d'intrants et des économies d'eau. Les demandes sont suspendues du 30 septembre 2026 à mi-janvier 2027. Seulement pour les fermes du bassin Seine-Normandie.",
+      "themes": [
+        "eau",
+        "bio",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite",
+      "source": "https://www.eau-seine-normandie.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-seine-normandie-fr-agriculteurs-aides-financieres-du-programme-eau-climat-biodiversite-r27",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Seine-Normandie)",
+      "organisme": "Agence de l'eau Seine-Normandie",
+      "resume": "L'agence finance, de 80 à 100 % selon l'aide, la conversion bio, les mesures agroenvironnementales, le conseil, les haies, l'agroforesterie, les cultures à faible usage d'intrants et des économies d'eau. Les demandes sont suspendues du 30 septembre 2026 à mi-janvier 2027. Seulement pour les fermes du bassin Seine-Normandie.",
+      "themes": [
+        "eau",
+        "bio",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite",
+      "source": "https://www.eau-seine-normandie.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-seine-normandie-fr-agriculteurs-aides-financieres-du-programme-eau-climat-biodiversite-r28",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Seine-Normandie)",
+      "organisme": "Agence de l'eau Seine-Normandie",
+      "resume": "L'agence finance, de 80 à 100 % selon l'aide, la conversion bio, les mesures agroenvironnementales, le conseil, les haies, l'agroforesterie, les cultures à faible usage d'intrants et des économies d'eau. Les demandes sont suspendues du 30 septembre 2026 à mi-janvier 2027. Seulement pour les fermes du bassin Seine-Normandie.",
+      "themes": [
+        "eau",
+        "bio",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite",
+      "source": "https://www.eau-seine-normandie.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-seine-normandie-fr-agriculteurs-aides-financieres-du-programme-eau-climat-biodiversite-r32",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Seine-Normandie)",
+      "organisme": "Agence de l'eau Seine-Normandie",
+      "resume": "L'agence finance, de 80 à 100 % selon l'aide, la conversion bio, les mesures agroenvironnementales, le conseil, les haies, l'agroforesterie, les cultures à faible usage d'intrants et des économies d'eau. Les demandes sont suspendues du 30 septembre 2026 à mi-janvier 2027. Seulement pour les fermes du bassin Seine-Normandie.",
+      "themes": [
+        "eau",
+        "bio",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite",
+      "source": "https://www.eau-seine-normandie.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eau-seine-normandie-fr-agriculteurs-aides-financieres-du-programme-eau-climat-biodiversite-r44",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Seine-Normandie)",
+      "organisme": "Agence de l'eau Seine-Normandie",
+      "resume": "L'agence finance, de 80 à 100 % selon l'aide, la conversion bio, les mesures agroenvironnementales, le conseil, les haies, l'agroforesterie, les cultures à faible usage d'intrants et des économies d'eau. Les demandes sont suspendues du 30 septembre 2026 à mi-janvier 2027. Seulement pour les fermes du bassin Seine-Normandie.",
+      "themes": [
+        "eau",
+        "bio",
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite",
+      "source": "https://www.eau-seine-normandie.fr/agriculteur",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eaurmc-fr-jcms-vmr-42826-fr-agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites-r27",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse)",
+      "organisme": "Agence de l'eau Rhône-Méditerranée-Corse",
+      "resume": "L'agence soutient la conversion bio, les mesures agroenvironnementales, les paiements pour services environnementaux, le matériel pour réduire les pesticides, les bâtiments d'élevage et les économies d'eau. Les demandes passent souvent par la Région. Seulement pour les fermes du bassin Rhône-Méditerranée-Corse.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eaurmc.fr/jcms/vmr_42826/fr/agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites",
+      "source": "https://www.eaurmc.fr/jcms/gbr_5905/fr/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eaurmc-fr-jcms-vmr-42826-fr-agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites-r44",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse)",
+      "organisme": "Agence de l'eau Rhône-Méditerranée-Corse",
+      "resume": "L'agence soutient la conversion bio, les mesures agroenvironnementales, les paiements pour services environnementaux, le matériel pour réduire les pesticides, les bâtiments d'élevage et les économies d'eau. Les demandes passent souvent par la Région. Seulement pour les fermes du bassin Rhône-Méditerranée-Corse.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eaurmc.fr/jcms/vmr_42826/fr/agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites",
+      "source": "https://www.eaurmc.fr/jcms/gbr_5905/fr/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eaurmc-fr-jcms-vmr-42826-fr-agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites-r76",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse)",
+      "organisme": "Agence de l'eau Rhône-Méditerranée-Corse",
+      "resume": "L'agence soutient la conversion bio, les mesures agroenvironnementales, les paiements pour services environnementaux, le matériel pour réduire les pesticides, les bâtiments d'élevage et les économies d'eau. Les demandes passent souvent par la Région. Seulement pour les fermes du bassin Rhône-Méditerranée-Corse.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eaurmc.fr/jcms/vmr_42826/fr/agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites",
+      "source": "https://www.eaurmc.fr/jcms/gbr_5905/fr/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eaurmc-fr-jcms-vmr-42826-fr-agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites-r84",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse)",
+      "organisme": "Agence de l'eau Rhône-Méditerranée-Corse",
+      "resume": "L'agence soutient la conversion bio, les mesures agroenvironnementales, les paiements pour services environnementaux, le matériel pour réduire les pesticides, les bâtiments d'élevage et les économies d'eau. Les demandes passent souvent par la Région. Seulement pour les fermes du bassin Rhône-Méditerranée-Corse.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eaurmc.fr/jcms/vmr_42826/fr/agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites",
+      "source": "https://www.eaurmc.fr/jcms/gbr_5905/fr/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eaurmc-fr-jcms-vmr-42826-fr-agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites-r93",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse)",
+      "organisme": "Agence de l'eau Rhône-Méditerranée-Corse",
+      "resume": "L'agence soutient la conversion bio, les mesures agroenvironnementales, les paiements pour services environnementaux, le matériel pour réduire les pesticides, les bâtiments d'élevage et les économies d'eau. Les demandes passent souvent par la Région.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "93"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eaurmc.fr/jcms/vmr_42826/fr/agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites",
+      "source": "https://www.eaurmc.fr/jcms/gbr_5905/fr/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-eaurmc-fr-jcms-vmr-42826-fr-agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites-r94",
+      "titre": "Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse)",
+      "organisme": "Agence de l'eau Rhône-Méditerranée-Corse",
+      "resume": "L'agence soutient la conversion bio, les mesures agroenvironnementales, les paiements pour services environnementaux, le matériel pour réduire les pesticides, les bâtiments d'élevage et les économies d'eau. Les demandes passent souvent par la Région.",
+      "themes": [
+        "eau",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": null,
+      "lien": "https://www.eaurmc.fr/jcms/vmr_42826/fr/agriculteurs-l-agence-accompagne-le-developpement-durable-de-vos-activites",
+      "source": "https://www.eaurmc.fr/jcms/gbr_5905/fr/agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-europe-guadeloupe-fr-les-financements-europeens-feader",
+      "titre": "Aides FEADER aux exploitations agricoles de Guadeloupe",
+      "organisme": "Région Guadeloupe",
+      "resume": "Dispositifs européens FEADER 2023-2027 : soutien aux exploitations agricoles, aide à l'installation, formation et conseil, infrastructures d'eau agricoles. Les demandes se déposent au fil de l'eau.",
+      "themes": [
+        "installation",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "01"
+      },
+      "dateLimite": null,
+      "lien": "https://www.europe-guadeloupe.fr/les-financements-europeens/feader/",
+      "source": "https://www.europe-guadeloupe.fr/les-financements-europeens/feader/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-europe-guyane-fr-appels-a-projets-appel-a-projets-73-01-adaptation-au-changement-climatique",
+      "titre": "Appel à projets 73.01 : adaptation au changement climatique (eau)",
+      "organisme": "Collectivité territoriale de Guyane",
+      "resume": "Aide à 80 % (jusqu'à 32 000 € par dossier) pour stocker l'eau, abreuver les animaux et irriguer. Ouvert aux agriculteurs, éleveurs et groupements de Guyane ; dépôt jusqu'au 30 novembre 2027.",
+      "themes": [
+        "eau",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "03"
+      },
+      "dateLimite": "2027-11-30",
+      "lien": "https://www.europe-guyane.fr/appels-a-projets/appel-a-projets-73-01-adaptation-au-changement-climatique/",
+      "source": "https://www.europe-guyane.fr/appels-a-projets/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-europe-guyane-fr-programmes-feader-le-programme-psn-feader-23-27",
+      "titre": "FEADER 2023-2027 : modernisation et installation en agriculture",
+      "organisme": "Collectivité territoriale de Guyane",
+      "resume": "Programme européen avec la modernisation des exploitations, l'agroforesterie, l'aide à l'installation (dotation jeune agriculteur), l'aide à la petite exploitation et la dotation nouvel installé.",
+      "themes": [
+        "installation",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "03"
+      },
+      "dateLimite": null,
+      "lien": "https://www.europe-guyane.fr/programmes/feader/le-programme-psn-feader-23-27/",
+      "source": "https://www.europe-guyane.fr/programmes/feader/le-programme-psn-feader-23-27/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-finistere-fr-aides-et-services-economie-attractivite-agriculture-et-alimentation-agriculteurs-les-aides-pour-vos-plantations",
+      "titre": "Plantations de haies et d'arbres sur la ferme (Finistère)",
+      "organisme": "Département du Finistère",
+      "resume": "Le Département paie 80 % des dépenses de haies, talus, bosquets, arbres isolés ou agroforesterie sur la ferme, entre 1 000 € de dépenses et 7 500 € d'aide par dossier. Une demande tous les 3 ans au plus.",
+      "themes": [
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "29"
+      },
+      "dateLimite": null,
+      "lien": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/agriculteurs-les-aides-pour-vos-plantations/",
+      "source": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-finistere-fr-aides-et-services-economie-attractivite-agriculture-et-alimentation-aide-pour-linstallation-en-agriculture",
+      "titre": "Aide à l'installation en agriculture (Finistère)",
+      "organisme": "Département du Finistère",
+      "resume": "Le Département ajoute 6 000 € à la dotation jeune agriculteur de la Région, et peut donner jusqu'à 4 000 € en dehors de cette dotation. Un complément de 1 000 € existe pour entrer dans une CUMA après l'installation.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "29"
+      },
+      "dateLimite": null,
+      "lien": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/aide-pour-linstallation-en-agriculture/",
+      "source": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-finistere-fr-aides-et-services-economie-attractivite-agriculture-et-alimentation-aides-aux-investissements-resilients",
+      "titre": "Investissements résilients (Finistère)",
+      "organisme": "Département du Finistère",
+      "resume": "Le Département aide à financer l'équipement éco-énergie du tank à lait, un hangar à fourrage, les chemins d'accès aux pâturages et les agroéquipements qui remplacent les traitements chimiques, avec des taux de 15 à 40 % selon l'investissement.",
+      "themes": [
+        "materiel",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "29"
+      },
+      "dateLimite": null,
+      "lien": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/aides-aux-investissements-resilients/",
+      "source": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-finistere-fr-aides-et-services-economie-attractivite-agriculture-et-alimentation-soutien-aux-demarches-de-qualite-des-productions",
+      "titre": "Entrer dans une démarche de qualité (Finistère)",
+      "organisme": "Département du Finistère",
+      "resume": "Une aide de 1 000 € au plus pour couvrir les frais d'entrée ou d'adhésion à un label officiel (bio, Label Rouge, AOP, IGP...).",
+      "themes": [
+        "bio",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "29"
+      },
+      "dateLimite": null,
+      "lien": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/soutien-aux-demarches-de-qualite-des-productions/",
+      "source": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-finistere-fr-aides-et-services-economie-attractivite-agriculture-et-alimentation-soutien-aux-investissements-de-transformation-et-ou-vente-directe-de-produits-agricoles-a-la-ferme",
+      "titre": "Transformation et vente directe à la ferme (Finistère)",
+      "organisme": "Département du Finistère",
+      "resume": "Le Département aide les investissements pour transformer et vendre ses produits à la ferme : 25 % des dépenses, avec des bonus possibles jusqu'à 40 % au total. Pour les dépenses de moins de 60 000 € HT.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "29"
+      },
+      "dateLimite": null,
+      "lien": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/soutien-aux-investissements-de-transformation-et-ou-vente-directe-de-produits-agricoles-a-la-ferme/",
+      "source": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-gard-fr-mes-demarches-pour-lenvironnement-et-lagriculture-lhydraulique-agricole",
+      "titre": "Hydraulique agricole",
+      "organisme": "Département du Gard",
+      "resume": "Aides à l'hydraulique agricole individuelle et collective, ouvertes aux agriculteurs, aux ASA et aux ASL ; le taux dépend de la zone et de la situation.",
+      "themes": [
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "30"
+      },
+      "dateLimite": null,
+      "lien": "https://www.gard.fr/mes-demarches/pour-lenvironnement-et-lagriculture/lhydraulique-agricole",
+      "source": "https://www.gard.fr/mes-demarches/pour-lenvironnement-et-lagriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-grandest-fr-vos-aides-regionales-conseil-a-linstallation",
+      "titre": "Conseil à l'installation (Grand Est)",
+      "organisme": "Région Grand Est",
+      "resume": "Rembourse 80 % du coût d'un diagnostic ou d'une étude de faisabilité pour un projet d'installation agricole, dans la limite de 1 500 €. Pour les moins de 51 ans qui s'installent en Grand Est. Le dépôt en ligne est suspendu du 7 décembre 2026 au 10 janvier 2027.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": null,
+      "lien": "https://www.grandest.fr/vos-aides-regionales/conseil-a-linstallation/",
+      "source": "https://www.grandest.fr/vos-aides-regionales/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-grandest-fr-vos-aides-regionales-installation-agriculture",
+      "titre": "Aide à l'installation en agriculture (Grand Est)",
+      "organisme": "Région Grand Est",
+      "resume": "Aide forfaitaire pour les jeunes de 18 à 40 ans, diplômés, qui s'installent pour la première fois comme chef d'exploitation en Grand Est. Jusqu'à 44 000 € avec les bonifications (Région et Europe), pour un engagement de 4 ans.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": null,
+      "lien": "https://www.grandest.fr/vos-aides-regionales/installation-agriculture/",
+      "source": "https://www.grandest.fr/vos-aides-regionales/installation-agriculture/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-haute-garonne-fr-aide-departementale-aux-nouveaux-installes-agricoles",
+      "titre": "Aide aux nouveaux installés agricoles",
+      "organisme": "Département de la Haute-Garonne",
+      "resume": "Aide de trésorerie de 1 500 € (jusqu'à 4 500 € avec majorations) pour les nouveaux agriculteurs qui reçoivent la Dotation Nouvel Agriculteur de la Région.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "31"
+      },
+      "dateLimite": null,
+      "lien": "https://www.haute-garonne.fr/aide-departementale-aux-nouveaux-installes-agricoles",
+      "source": "https://www.haute-garonne.fr/lagriculture-en-haute-garonne",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-haute-garonne-fr-aide-departementale-aux-petits-investissements-agricoles",
+      "titre": "Aide aux petits investissements agricoles",
+      "organisme": "Département de la Haute-Garonne",
+      "resume": "Le Département finance 10 % (jusqu'à 20 % selon les projets) des petits investissements retenus par la Région dans le Pass petits investissements, pour les exploitations affiliées à la MSA ayant leur siège en Haute-Garonne.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "31"
+      },
+      "dateLimite": null,
+      "lien": "https://www.haute-garonne.fr/aide-departementale-aux-petits-investissements-agricoles",
+      "source": "https://www.haute-garonne.fr/lagriculture-en-haute-garonne",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-haute-vienne-fr-nos-actions-agriculture-le-departement-accompagne-les-agriculteurs-aide-a-la-diversification-des-productions-maraicheres-en-petits-fruits-et-en-arboriculture",
+      "titre": "Diversification : maraîchage, petits fruits, arboriculture",
+      "organisme": "Département de la Haute-Vienne",
+      "resume": "Aide au développement de la production de légumes, de petits fruits et d'arbres fruitiers pour les exploitants installés ou en cours d'installation.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "87"
+      },
+      "dateLimite": null,
+      "lien": "https://www.haute-vienne.fr/nos-actions/agriculture/le-departement-accompagne-les-agriculteurs/aide-a-la-diversification-des-productions-maraicheres-en-petits-fruits-et-en-arboriculture",
+      "source": "https://www.haute-vienne.fr/nos-actions/agriculture/le-departement-accompagne-les-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-haute-vienne-fr-nos-actions-agriculture-le-departement-accompagne-les-agriculteurs-dispositif-de-prevention-sanitaire-pour-les-agriculteurs-nouvellement-installes",
+      "titre": "Prévention sanitaire pour les éleveurs nouvellement installés",
+      "organisme": "Département de la Haute-Vienne",
+      "resume": "Visites de prévention par un vétérinaire et aide pour acheter un kit de prévention, pour les éleveurs récemment installés.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "87"
+      },
+      "dateLimite": null,
+      "lien": "https://www.haute-vienne.fr/nos-actions/agriculture/le-departement-accompagne-les-agriculteurs/dispositif-de-prevention-sanitaire-pour-les-agriculteurs-nouvellement-installes",
+      "source": "https://www.haute-vienne.fr/nos-actions/agriculture/le-departement-accompagne-les-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-haute-vienne-fr-nos-actions-agriculture-le-departement-accompagne-les-agriculteurs-prime-departementale-a-linstallation-des-nouveaux-et-jeunes-agriculteurs",
+      "titre": "Prime à l'installation des nouveaux et jeunes agriculteurs",
+      "organisme": "Département de la Haute-Vienne",
+      "resume": "Prime pouvant aller jusqu'à 6 000 € pour les jeunes agriculteurs (moins de 40 ans) et nouveaux agriculteurs (moins de 55 ans) qui s'installent en Haute-Vienne et touchent la dotation régionale DNJA.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "87"
+      },
+      "dateLimite": null,
+      "lien": "https://www.haute-vienne.fr/nos-actions/agriculture/le-departement-accompagne-les-agriculteurs/prime-departementale-a-linstallation-des-nouveaux-et-jeunes-agriculteurs",
+      "source": "https://www.haute-vienne.fr/nos-actions/agriculture/le-departement-accompagne-les-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-hautes-alpes-fr-guide-des-aides-echanges-amiables",
+      "titre": "Échanges amiables de terres",
+      "organisme": "Département des Hautes-Alpes",
+      "resume": "Le Département rembourse 80 % des frais d'un échange amiable de parcelles (notaire, document d'arpentage, SAFER), jusqu'à 2 000 € par demandeur.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "05"
+      },
+      "dateLimite": null,
+      "lien": "https://www.hautes-alpes.fr/guide-des-aides/echanges-amiables/",
+      "source": "https://www.hautes-alpes.fr/thematique-profil/un-agriculteur/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-hautes-alpes-fr-guide-des-aides-filiere-lait-creation-ou-reprise-dunite-de-production-laitiere",
+      "titre": "Filière lait : création ou reprise d'une unité de production laitière",
+      "organisme": "Département des Hautes-Alpes",
+      "resume": "Aide forfaitaire de 30 000 € ou 50 000 € pour créer ou reprendre un atelier laitier (bâtiments, matériel de traite, cheptel), à partir de 150 000 € de dépenses. Pour les exploitants à titre principal du département.",
+      "themes": [
+        "elevage",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "05"
+      },
+      "dateLimite": null,
+      "lien": "https://www.hautes-alpes.fr/guide-des-aides/filiere-lait-creation-ou-reprise-dunite-de-production-laitiere/",
+      "source": "https://www.hautes-alpes.fr/thematique-profil/un-agriculteur/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-hautes-alpes-fr-guide-des-aides-renovation-du-verger-alpin",
+      "titre": "Rénovation du verger alpin",
+      "organisme": "Département des Hautes-Alpes",
+      "resume": "Aide aux arboriculteurs pour des filets paragrêle et des équipements contre le gel et d'irrigation sur des plantations de moins de deux ans : 40 % des dépenses (50 % en démarche environnementale), dans la limite de 18 000 € par hectare et 5 hectares par an.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "05"
+      },
+      "dateLimite": null,
+      "lien": "https://www.hautes-alpes.fr/guide-des-aides/renovation-du-verger-alpin/",
+      "source": "https://www.hautes-alpes.fr/thematique-profil/un-agriculteur/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-iledefrance-fr-aides-et-appels-a-projets-aide-rebond-pour-les-exploitations-agricoles-franciliennes",
+      "titre": "Aide rebond 2026 pour les exploitations franciliennes",
+      "organisme": "Région Île-de-France",
+      "resume": "Aide forfaitaire de 1 000 € par exploitation pour les agriculteurs actifs d'Île-de-France qui ont des difficultés de trésorerie en 2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "11"
+      },
+      "dateLimite": null,
+      "lien": "https://www.iledefrance.fr/aides-et-appels-a-projets/aide-rebond-pour-les-exploitations-agricoles-franciliennes",
+      "source": "https://www.iledefrance.fr/aides-et-appels-a-projets/aide-rebond-pour-les-exploitations-agricoles-franciliennes",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-iledefrance-fr-aides-et-appels-a-projets-feader-aide-linstallation-du-jeune-agriculteur",
+      "titre": "Aide à l'installation du jeune agriculteur (Île-de-France)",
+      "organisme": "Région Île-de-France",
+      "resume": "Aide de trésorerie de 22 000 € pour les 18 à moins de 40 ans qui s'installent pour la première fois en Île-de-France, avec des bonifications (bio, valeur ajoutée, gros investissements). Montants divisés par 2 en installation secondaire.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "11"
+      },
+      "dateLimite": null,
+      "lien": "https://www.iledefrance.fr/aides-et-appels-a-projets/feader-aide-linstallation-du-jeune-agriculteur",
+      "source": "https://www.iledefrance.fr/toutes-les-actualites/agriculture-30-000-euros-pour-accompagner-la-transmission-des-exploitations",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-au-parrainage",
+      "titre": "Aide au parrainage (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Une aide financière en plus de celle de la Région pour un futur jeune agriculteur qui fait son stage pratique chez un cédant, à condition de s'installer hors cadre familial.",
+      "themes": [
+        "installation",
+        "formation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-au-parrainage",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-au-sechage-en-grange",
+      "titre": "Séchage en grange (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Le Département aide à acheter un séchoir en grange et une auto-chargeuse à foin, pour les agriculteurs à titre principal et les sociétés agricoles.",
+      "themes": [
+        "materiel",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-au-sechage-en-grange",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-aux-economies-denergie",
+      "titre": "Économies d'énergie sur le tank à lait (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Le Département aide à installer un pré-refroidisseur ou un récupérateur de chaleur sur le tank à lait, pour les agriculteurs à titre principal et les sociétés agricoles.",
+      "themes": [
+        "energie",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-aux-economies-denergie",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-aux-investissements-favorables-la-biodiversite-sur-les-exploitations",
+      "titre": "Investissements favorables à la biodiversité (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Le Département aide les prairies naturelles, mares, haies, bandes fleuries et leur matériel d'entretien. Un diagnostic biodiversité par un naturaliste et un technicien agricole est demandé avant le dossier.",
+      "themes": [
+        "haies",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-aux-investissements-favorables-la-biodiversite-sur-les-exploitations",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-la-conversion-aux-systemes-herbager-et-agrobiologique-conversion-et",
+      "titre": "Passage en système herbager ou bio (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Le Département finance un diagnostic global de la ferme et un accompagnement technique individuel pour maintenir ou développer un système herbager ou biologique.",
+      "themes": [
+        "bio",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-la-conversion-aux-systemes-herbager-et-agrobiologique-conversion-et",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-la-diversification",
+      "titre": "Aide à la diversification (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Le Département aide les investissements pour produire sous label ou en race menacée, transformer et vendre à la ferme, ou accueillir du public sur la ferme (matériel d'occasion possible sous conditions).",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-la-diversification",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-la-relance-des-exploitations-agricoles",
+      "titre": "Aide aux agriculteurs en difficulté (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Une aide financière et la prise en charge d'un accompagnement technique et économique pour les agriculteurs en difficulté, après décision d'une cellule d'accompagnement.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-la-relance-des-exploitations-agricoles",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ille-et-vilaine-fr-les-aides-du-departement-aide-linstallation",
+      "titre": "Aide à l'installation (Ille-et-Vilaine)",
+      "organisme": "Département d'Ille-et-Vilaine",
+      "resume": "Une aide en plus de la DJA, ou pour les plus de 40 ans, pour s'installer hors cadre familial avec un projet économe en intrants, diversifié ou à forte valeur ajoutée. Il faut un plan de professionnalisation avec étude économique.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "35"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-linstallation",
+      "source": "https://www.ille-et-vilaine.fr/agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-isere-fr-aides-demarches-aide-aux-agriculteurs-victimes-dactes-malveillance",
+      "titre": "Aide aux agriculteurs victimes d'actes de malveillance",
+      "organisme": "Département de l'Isère",
+      "resume": "Subvention aux exploitations agricoles de l'Isère touchées par des dégâts sur leur matériel ou leurs animaux dus à des actes de malveillance.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "38"
+      },
+      "dateLimite": null,
+      "lien": "https://www.isere.fr/aides-demarches/aide-aux-agriculteurs-victimes-dactes-malveillance",
+      "source": "https://www.isere.fr/aides-demarches",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-isere-fr-aides-demarches-investir-dans-les-exploitations-delevage",
+      "titre": "Investir dans les exploitations d'élevage",
+      "organisme": "Département de l'Isère",
+      "resume": "Cofinance les investissements des exploitations d'élevage de l'Isère (compétitivité, adaptation au climat, conditions de travail) avec la Région, dans le cadre du programme européen 2023-2027.",
+      "themes": [
+        "elevage",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "38"
+      },
+      "dateLimite": null,
+      "lien": "https://www.isere.fr/aides-demarches/investir-dans-les-exploitations-delevage",
+      "source": "https://www.isere.fr/aides-demarches",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-laregion-fr-contrat-agriculture-durable",
+      "titre": "Contrat Agriculture Durable",
+      "organisme": "Région Occitanie",
+      "resume": "Accompagnement personnalisé d'une ferme pour préparer un projet sur cinq ans, financé par un forfait de 1 500 € par contrat validé, versé à la structure d'accompagnement.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://www.laregion.fr/contrat-agriculture-durable",
+      "source": "https://www.laregion.fr/Aux-cotes-des-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-laregion-fr-dispositif-d-intervention-regionale-pour-la-gestion-de-l-eau-agricole",
+      "titre": "Gestion de l'eau agricole",
+      "organisme": "Région Occitanie",
+      "resume": "Aide aux projets qui optimisent l'usage de l'eau en agriculture (études, investissements hydrauliques, conseil, travaux après intempéries) ; les exploitations agricoles peuvent en bénéficier.",
+      "themes": [
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://www.laregion.fr/Dispositif-d-intervention-regionale-pour-la-gestion-de-l-eau-agricole",
+      "source": "https://www.laregion.fr/Aux-cotes-des-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-laregion-fr-dotation-jeune-agriculteur-feader-23-27",
+      "titre": "Dotation Jeune Agriculteur (DJA)",
+      "organisme": "Région Occitanie",
+      "resume": "Aide de trésorerie pour démarrer l'activité des jeunes agriculteurs qui s'installent en Occitanie.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://www.laregion.fr/Dotation-Jeune-Agriculteur-FEADER-23-27",
+      "source": "https://www.laregion.fr/Aux-cotes-des-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-laregion-fr-dotation-nouvel-agriculteur-feader-23-27",
+      "titre": "Dotation Nouvel Agriculteur (DNA)",
+      "organisme": "Région Occitanie",
+      "resume": "Aide de trésorerie pour démarrer l'activité des nouveaux agriculteurs de plus de 40 ans (et certains moins de 40 ans sous conditions) qui s'installent en Occitanie.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://www.laregion.fr/Dotation-Nouvel-Agriculteur-FEADER-23-27",
+      "source": "https://www.laregion.fr/Aux-cotes-des-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-laregion-fr-pass-petits-investissements-dans-les-exploitations-agricoles",
+      "titre": "Pass petits investissements dans les exploitations agricoles",
+      "organisme": "Région Occitanie",
+      "resume": "Aide aux petits investissements ciblés des exploitations (dépenses de moins de 20 000 € HT, subvention minimale de 1 000 €) pour la transition agroécologique et l'adaptation au climat.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": null,
+      "lien": "https://www.laregion.fr/Pass-Petits-investissements-dans-les-exploitations-agricoles",
+      "source": "https://www.laregion.fr/Aux-cotes-des-agriculteurs",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-le64-fr-aide-aux-jeunes-agriculteurs",
+      "titre": "Aide aux jeunes agriculteurs",
+      "organisme": "Département des Pyrénées-Atlantiques",
+      "resume": "Aide complémentaire à la dotation jeune agriculteur pour les 18-40 ans qui s'installent comme chef d'exploitation dans le département (forfait de base et bonifications).",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "64"
+      },
+      "dateLimite": null,
+      "lien": "https://www.le64.fr/aide-aux-jeunes-agriculteurs",
+      "source": "https://www.le64.fr/developpement-rural-et-agricole",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-ledepartement66-fr-les-dossiers-de-subvention-pour-les-agriculteurs",
+      "titre": "Aides du Département aux agriculteurs (plantation, installation, fermes isolées)",
+      "organisme": "Département des Pyrénées-Orientales",
+      "resume": "Aides du Département : plantation d'oliviers et de cerisiers, aide aux jeunes agriculteurs pour leur plan de développement, raccordement à l'eau potable et à l'électricité des exploitations isolées.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "66"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ledepartement66.fr/les-dossiers-de-subvention-pour-les-agriculteurs/",
+      "source": "https://www.ledepartement66.fr/les-dossiers-de-subvention-pour-les-agriculteurs/",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-loire-fr-jcms-lw-1367400-fr-developper-la-qualite-des-productions-ligeriennes",
+      "titre": "Qualité des productions ligériennes",
+      "organisme": "Département de la Loire",
+      "resume": "Finance 30 % du matériel de transformation à la ferme et des équipements réduisant la pénibilité, pour les agriculteurs de la Loire produisant sous label de qualité (dépense plafonnée à 7 500 €). Dans la limite de l'enveloppe annuelle.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "42"
+      },
+      "dateLimite": null,
+      "lien": "https://www.loire.fr/jcms/lw_1367400/fr/developper-la-qualite-des-productions-ligeriennes",
+      "source": "https://www.loire.fr/jcms/lw_1332003/fr/economie-agricole",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-loire-fr-jcms-lw-1367401-fr-developper-la-vente-directe",
+      "titre": "Développer la vente directe",
+      "organisme": "Département de la Loire",
+      "resume": "Finance 40 % du matériel et des investissements numériques de vente directe (vitrine réfrigérée, site internet, caisse), jusqu'à 2 000 € d'aide, pour les exploitants de la Loire. Dans la limite de l'enveloppe annuelle.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "42"
+      },
+      "dateLimite": null,
+      "lien": "https://www.loire.fr/jcms/lw_1367401/fr/developper-la-vente-directe",
+      "source": "https://www.loire.fr/jcms/lw_1332003/fr/economie-agricole",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-loire-fr-jcms-lw-1367403-fr-ameliorer-l-efficacite-energetique",
+      "titre": "Efficacité énergétique des exploitations",
+      "organisme": "Département de la Loire",
+      "resume": "Finance 35 % d'équipements économes en énergie (pré-refroidisseur de lait, chauffe-eau solaire, récupérateur de chaleur), jusqu'à 2 100 € d'aide, pour les agriculteurs de la Loire. Dans la limite de l'enveloppe annuelle.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "42"
+      },
+      "dateLimite": null,
+      "lien": "https://www.loire.fr/jcms/lw_1367403/fr/ameliorer-l-efficacite-energetique",
+      "source": "https://www.loire.fr/jcms/lw_1332003/fr/economie-agricole",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-loire-fr-jcms-lw-1367406-fr-integration-paysagere-des-batiments-agricoles",
+      "titre": "Intégration paysagère des bâtiments agricoles",
+      "organisme": "Département de la Loire",
+      "resume": "Finance un diagnostic (50 %) puis jusqu'à 50 % des travaux d'embellissement de bâtiments agricoles et locaux de vente, dans la limite de 17 000 € HT, pour les agriculteurs de la Loire qui vendent à la ferme.",
+      "themes": [
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "42"
+      },
+      "dateLimite": null,
+      "lien": "https://www.loire.fr/jcms/lw_1367406/fr/integration-paysagere-des-batiments-agricoles",
+      "source": "https://www.loire.fr/jcms/lw_1332003/fr/economie-agricole",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-lotetgaronne-fr-vivre-trouver-une-aide-consultez-les-subventions-departementales-equipement-de-protection-contre-le-gel-en-arboriculture",
+      "titre": "Protection contre le gel en arboriculture",
+      "organisme": "Département de Lot-et-Garonne",
+      "resume": "Cofinancement des équipements de protection des cultures contre le gel pour les exploitants agricoles du département engagés en bio ou en certification environnementale (HVE).",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "47"
+      },
+      "dateLimite": null,
+      "lien": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales/equipement-de-protection-contre-le-gel-en-arboriculture",
+      "source": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-lotetgaronne-fr-vivre-trouver-une-aide-consultez-les-subventions-departementales-soutien-aux-projets-de-creation-extension-de-reserves-en-eau-volet-travaux",
+      "titre": "Création ou extension de réserves d'eau (travaux)",
+      "organisme": "Département de Lot-et-Garonne",
+      "resume": "Aide aux exploitants agricoles pour créer ou agrandir des réserves d'eau (protection contre le gel, irrigation) ou remettre en état des plans d'eau existants.",
+      "themes": [
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "47"
+      },
+      "dateLimite": null,
+      "lien": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales/soutien-aux-projets-de-creation-extension-de-reserves-en-eau-volet-travaux",
+      "source": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-lotetgaronne-fr-vivre-trouver-une-aide-consultez-les-subventions-departementales-soutien-aux-projets-dinstallations-fixes-dirrigation",
+      "titre": "Installations fixes d'irrigation (réutilisation d'eaux usées)",
+      "organisme": "Département de Lot-et-Garonne",
+      "resume": "Aide aux exploitants pour les installations fixes d'irrigation (pompage, conduites, bornes) qui utilisent des eaux usées traitées.",
+      "themes": [
+        "eau"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "47"
+      },
+      "dateLimite": null,
+      "lien": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales/soutien-aux-projets-dinstallations-fixes-dirrigation",
+      "source": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-mayotte-fr-actualite-mwana-credits-un-nouveau-soutien-concret-pour-lagriculture-mahoraise",
+      "titre": "Mwana Crédits : soutien à la modernisation des petites exploitations",
+      "organisme": "Département de Mayotte",
+      "resume": "Subvention allant jusqu'à 90 %, couplée à deux prêts du Crédit Agricole, pour des bâtiments d'élevage, des serres mobiles et du matériel, en priorité pour les petites exploitations.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "06"
+      },
+      "dateLimite": null,
+      "lien": "https://www.mayotte.fr/actualite/mwana-credits-un-nouveau-soutien-concret-pour-lagriculture-mahoraise",
+      "source": "https://www.mayotte.fr/actualite/mwana-credits-un-nouveau-soutien-concret-pour-lagriculture-mahoraise",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-meuse-fr-information-transversale-guide-des-aides-soutien-a-linvestissement-pour-une-agriculture-resiliente-5145",
+      "titre": "Investissement pour une agriculture résiliente (Meuse)",
+      "organisme": "Département de la Meuse",
+      "resume": "Aide de 10 à 30 % pour des équipements d'élevage, de maraîchage, de transformation à la ferme ou d'adaptation au climat. Le dossier se dépose avant le début des travaux.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "55"
+      },
+      "dateLimite": null,
+      "lien": "https://www.meuse.fr/information-transversale/guide-des-aides/soutien-a-linvestissement-pour-une-agriculture-resiliente-5145",
+      "source": "https://www.meuse.fr/le-departement/agit-pour-vous/transition-ecologique/agriculture-et-circuits-courts",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-odarc-corsica-accompagnement-de-l-installation-agricole-r64-html",
+      "titre": "Installation : dotation jeune agriculteur",
+      "organisme": "ODARC (Collectivité de Corse)",
+      "resume": "Dotation aux jeunes qui s'installent en agriculture en Corse (intervention 75.03). Fin de dépôt indiquée au 31/12/2027.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": "2027-12-31",
+      "lien": "https://www.odarc.corsica/Accompagnement-de-l-installation-agricole_r64.html",
+      "source": "https://www.odarc.corsica/Les-dispositifs-d-aide_r50.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-odarc-corsica-aide-a-la-conversion-de-l-agriculture-biologique-cab-r62-html",
+      "titre": "Conversion à l'agriculture biologique",
+      "organisme": "ODARC (Collectivité de Corse)",
+      "resume": "Aide à la conversion d'une exploitation vers l'agriculture biologique (intervention 70.03). Dépôt jusqu'au 15 mai de l'année de la demande.",
+      "themes": [
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": null,
+      "lien": "https://www.odarc.corsica/Aide-a-la-Conversion-de-l-Agriculture-Biologique-CAB_r62.html",
+      "source": "https://www.odarc.corsica/Les-dispositifs-d-aide_r50.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-odarc-corsica-electrification-des-exploitations-agricoles-r70-html",
+      "titre": "Électrification des exploitations agricoles",
+      "organisme": "ODARC (Collectivité de Corse)",
+      "resume": "Appel à projets pour l'électrification des exploitations agricoles (intervention 73.12). Date de clôture : 31 décembre 2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://www.odarc.corsica/Electrification-des-exploitations-agricoles_r70.html",
+      "source": "https://www.odarc.corsica/Les-dispositifs-d-aide_r50.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-odarc-corsica-indemnite-compensatoire-de-handicaps-naturels-ichn-r59-html",
+      "titre": "Indemnité compensatoire de handicaps naturels (ICHN)",
+      "organisme": "ODARC (Collectivité de Corse)",
+      "resume": "Indemnité pour les exploitations situées en zones à handicaps naturels (interventions 71.04 à 71.06). Dépôt jusqu'au 15 mai de l'année de la demande.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": null,
+      "lien": "https://www.odarc.corsica/Indemnite-Compensatoire-de-Handicaps-Naturels-ICHN_r59.html",
+      "source": "https://www.odarc.corsica/Les-dispositifs-d-aide_r50.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-odarc-corsica-mesures-agroenvironnementales-et-climatiques-maec-r58-html",
+      "titre": "Mesures agroenvironnementales et climatiques (MAEC)",
+      "organisme": "ODARC (Collectivité de Corse)",
+      "resume": "Aides aux agriculteurs qui adoptent des pratiques favorables aux paysages, aux sols, à l'eau, aux corridors écologiques et aux abeilles. Dépôt au 15 mai ou 31 mai de l'année de la demande selon la mesure.",
+      "themes": [
+        "eau",
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": null,
+      "lien": "https://www.odarc.corsica/Mesures-agroenvironnementales-et-Climatiques-MAEC_r58.html",
+      "source": "https://www.odarc.corsica/Les-dispositifs-d-aide_r50.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-odarc-corsica-modernisation-des-exploitations-agricoles-materiels-batiments-et-mise-en-valeur-r52-html",
+      "titre": "Modernisation des exploitations : matériel, bâtiments, mise en valeur",
+      "organisme": "ODARC (Collectivité de Corse)",
+      "resume": "Appels à projets pour le matériel agricole, les bâtiments d'élevage et d'exploitation, la biosécurité porcine, les cultures protéiques, les clôtures et les caves viticoles. Les dates de clôture varient de fin 2026 à 2027 selon l'appel.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": null,
+      "lien": "https://www.odarc.corsica/Modernisation-des-exploitations-agricoles-materiels-batiments-et-mise-en-valeur_r52.html",
+      "source": "https://www.odarc.corsica/Les-dispositifs-d-aide_r50.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-orne-fr-services-panorama-economique-agriculture",
+      "titre": "Petits investissements des exploitations agricoles (Orne)",
+      "organisme": "Département de l'Orne",
+      "resume": "Le Département aide les investissements de 1 000 à 10 000 € HT (matériel neuf ou d'occasion) sur six thèmes dont le climat, les conditions de travail, l'herbe et les circuits courts. Un projet par ferme sur 3 ans ; prochaines demandes à partir du 1er janvier 2027.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "61"
+      },
+      "dateLimite": null,
+      "lien": "https://www.orne.fr/services/panorama-economique/agriculture",
+      "source": "https://www.orne.fr/services/panorama-economique/agriculture",
       "verifieLe": "2026-12-06"
     },
     {
@@ -199,6 +3186,42 @@
       "verifieLe": "2026-12-06"
     },
     {
+      "id": "www-touraine-fr-mes-services-au-quotidien-insertion-emploi-investir-en-touraine-html",
+      "titre": "Aide à la diversification agricole (Indre-et-Loire)",
+      "organisme": "Département d'Indre-et-Loire",
+      "resume": "Le Département aide à aménager des locaux ou acheter du matériel pour produire, stocker, transformer, vendre ou accueillir du public sur la ferme : 25 % sous 40 000 € d'investissement. Pour les projets que la Région ne peut pas financer.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "37"
+      },
+      "dateLimite": null,
+      "lien": "https://www.touraine.fr/mes-services-au-quotidien/insertion-emploi/investir-en-touraine.html",
+      "source": "https://www.touraine.fr/mes-services-au-quotidien/insertion-emploi/investir-en-touraine.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-vaucluse-fr-nos-territoires-lagriculture-vauclusienne-les-aides-a-lagriculture-graines-davenir-un-coup-de-pouce-aux-jeunes-agriculteurs-2692-html",
+      "titre": "Graines d'avenir : coup de pouce aux jeunes agriculteurs",
+      "organisme": "Département de Vaucluse",
+      "resume": "Aide des jeunes agriculteurs à s'équiper (véhicule frigorifique, désherbage mécanique, filets anti-insectes, pastoralisme, circuits courts) ; volet viticulture depuis 2026. Dossier complet à envoyer avant le 30 juin pour être traité l'année même.",
+      "themes": [
+        "installation",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "84"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vaucluse.fr/nos-territoires/lagriculture-vauclusienne/les-aides-a-lagriculture/graines-davenir-un-coup-de-pouce-aux-jeunes-agriculteurs-2692.html",
+      "source": "https://www.vaucluse.fr/nos-territoires/lagriculture-vauclusienne/les-aides-a-lagriculture-568.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
       "id": "www-vendee-fr-accompagnement-des-nouveaux-installes-en-agriculture",
       "titre": "Suivi après l'installation (Vendée)",
       "organisme": "Département de la Vendée",
@@ -265,6 +3288,40 @@
       "dateLimite": null,
       "lien": "https://www.vendee.fr/soutien-departemental-agroforesterie-intra-parcellaire",
       "source": "https://www.vendee.fr/soutien-departemental-agroforesterie-intra-parcellaire",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-vosges-fr-dispositifs-soutien-departemental-aux-initiatives-rurales-sdir",
+      "titre": "Initiatives rurales : diversification et transformation (Vosges)",
+      "organisme": "Département des Vosges",
+      "resume": "Aide jusqu'à 13 000 € (30 % des investissements au plus) pour du matériel ou de l'immobilier de diversification, de transformation ou de vente de produits alimentaires. Projets entre 3 000 € et 200 000 €.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "88"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vosges.fr/dispositifs/soutien-departemental-aux-initiatives-rurales-sdir/",
+      "source": "https://www.vosges.fr/dispositifs/?territoire%5B%5D=economie-34",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-vosges-fr-dispositifs-soutien-departemental-aux-investissements-lors-de-linstallation-agricole-sdia",
+      "titre": "Investissements à l'installation agricole (Vosges)",
+      "organisme": "Département des Vosges",
+      "resume": "Aide jusqu'à 6 000 € (20 % des investissements, 30 % en maraîchage) pour les jeunes agriculteurs de 35 ans maximum aidés à l'installation par la Région. Investissements de plus de 10 000 €.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "88"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vosges.fr/dispositifs/soutien-departemental-aux-investissements-lors-de-linstallation-agricole-sdia/",
+      "source": "https://www.vosges.fr/dispositifs/?territoire%5B%5D=economie-34",
       "verifieLe": "2026-12-06"
     }
   ]
