@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "misAJourLe": "2026-12-05",
+  "misAJourLe": "2026-12-06",
   "aides": [
+    {
+      "id": "agriculture-gouv-fr-aides-contre-la-predation",
+      "titre": "Protéger son troupeau contre le loup et l'ours",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Pour les éleveurs d'ovins et de caprins exposés au loup ou à l'ours : l'État compense une partie du gardiennage, des chiens de protection, des clôtures électriques et du conseil. La demande se fait sur Telepac ; les dépenses 2026 doivent être engagées avant le 31 décembre 2026.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2027-07-31",
+      "lien": "https://agriculture.gouv.fr/aides-contre-la-predation",
+      "source": "https://www.telepac.agriculture.gouv.fr/telepac/accueil.action",
+      "verifieLe": "2026-12-06"
+    },
     {
       "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html",
       "titre": "Conseil pour changer de pratiques (dont pesticides)",
@@ -18,7 +34,7 @@
       "dateLimite": null,
       "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
       "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr1-accompagnement-collectif-et-individuel-des-agriculteurs.html",
-      "verifieLe": "2026-12-05"
+      "verifieLe": "2026-12-06"
     },
     {
       "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-acquisition-de-materiel-et-equipement-agricole-investissem-html",
@@ -36,7 +52,80 @@
       "dateLimite": null,
       "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
       "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-acquisition-de-materiel-et-equipement-agricole--investissem.html",
-      "verifieLe": "2026-12-05"
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages-html",
+      "titre": "Mise aux normes des élevages et économies d'eau",
+      "organisme": "Agence de l'eau Loire-Bretagne",
+      "resume": "L'agence de l'eau aide les élevages des nouvelles zones vulnérables à mettre aux normes la collecte, le stockage et l'épandage des effluents. Elle finance aussi les économies d'eau dans les bâtiments (nettoyage, abreuvement).",
+      "themes": [
+        "elevage",
+        "eau",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "source": "https://aides-redevances.eau-loire-bretagne.fr/home/aides/fiches-dispositif-12e-programme/agr/agr5-travaux-et-equipements-de-mise-aux-normes-des-elevages.html",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-paysdelaloire-fr-les-aides-adhesion-cuma",
+      "titre": "Adhésion à une CUMA pour les nouveaux agriculteurs",
+      "organisme": "Région Pays de la Loire",
+      "resume": "La Région aide les nouveaux agriculteurs qui prennent des parts dans une coopérative de matériel (CUMA), pour partager les machines et baisser leurs charges. La demande se fait en ligne, avec un compte à son propre nom.",
+      "themes": [
+        "materiel",
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://www.paysdelaloire.fr/les-aides/adhesion-cuma",
+      "source": "https://www.paysdelaloire.fr/les-aides/adhesion-cuma",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-paysdelaloire-fr-les-aides-agriboost-elevage",
+      "titre": "AgriBoost Élevage : prêt pour s'installer en élevage",
+      "organisme": "Région Pays de la Loire",
+      "resume": "Un prêt de 25 000 € sur 5 ans au plus, dont la Région rembourse les intérêts dans la limite de 3,5 %, pour s'installer en élevage. Il faut bénéficier de la DJA avec sa modulation élevage.",
+      "themes": [
+        "installation",
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://www.paysdelaloire.fr/les-aides/agriboost-elevage",
+      "source": "https://www.paysdelaloire.fr/les-aides/agriboost-elevage",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-paysdelaloire-fr-les-aides-aide-linstallation-en-agriculture-biologique-hors-dja",
+      "titre": "S'installer en bio de 41 à 48 ans (hors DJA)",
+      "organisme": "Région Pays de la Loire",
+      "resume": "La Région aide l'installation en agriculture biologique des porteurs de projet de 41 ans à moins de 49 ans, en dehors de la DJA. Une étude d'installation est demandée ; le dossier se monte avec la CAB ou la Chambre d'agriculture.",
+      "themes": [
+        "installation",
+        "bio"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://www.paysdelaloire.fr/les-aides/aide-linstallation-en-agriculture-biologique-hors-dja",
+      "source": "https://www.paysdelaloire.fr/les-aides/aide-linstallation-en-agriculture-biologique-hors-dja",
+      "verifieLe": "2026-12-06"
     },
     {
       "id": "www-paysdelaloire-fr-les-aides-dotation-jeunes-agriculteurs-dja-feader",
@@ -53,7 +142,7 @@
       "dateLimite": null,
       "lien": "https://www.paysdelaloire.fr/les-aides/dotation-jeunes-agriculteurs-dja-feader",
       "source": "https://www.paysdelaloire.fr/les-aides/dotation-jeunes-agriculteurs-dja-feader",
-      "verifieLe": "2026-12-05"
+      "verifieLe": "2026-12-06"
     },
     {
       "id": "www-paysdelaloire-fr-les-aides-pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique",
@@ -70,7 +159,25 @@
       "dateLimite": null,
       "lien": "https://www.paysdelaloire.fr/les-aides/pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique",
       "source": "https://www.paysdelaloire.fr/les-aides/pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique",
-      "verifieLe": "2026-12-05"
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-paysdelaloire-fr-les-aides-transformation-de-produits-agricoles-issus-de-lexploitation-dite-transformation-la-ferme-feader",
+      "titre": "Atelier de transformation à la ferme (Région)",
+      "organisme": "Région Pays de la Loire",
+      "resume": "La Région aide à créer ou agrandir un atelier qui transforme les produits de la ferme, surtout pour l'alimentation humaine : transformation, conditionnement et stockage lié. Les dossiers sont reçus toute l'année, deux demandes au plus sur la programmation.",
+      "themes": [
+        "materiel",
+        "batiments"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": null,
+      "lien": "https://www.paysdelaloire.fr/les-aides/transformation-de-produits-agricoles-issus-de-lexploitation-dite-transformation-la-ferme-feader",
+      "source": "https://www.paysdelaloire.fr/les-aides/transformation-de-produits-agricoles-issus-de-lexploitation-dite-transformation-la-ferme-feader",
+      "verifieLe": "2026-12-06"
     },
     {
       "id": "www-paysdelaloire-fr-paysdelaloire-fr-aidescanicule",
@@ -89,7 +196,41 @@
       "dateLimite": "2027-01-05",
       "lien": "https://www.paysdelaloire.fr/paysdelaloire.fr/aidescanicule",
       "source": "https://www.paysdelaloire.fr/paysdelaloire.fr/aidescanicule",
-      "verifieLe": "2026-12-05"
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-vendee-fr-accompagnement-des-nouveaux-installes-en-agriculture",
+      "titre": "Suivi après l'installation (Vendée)",
+      "organisme": "Département de la Vendée",
+      "resume": "Le Département aide le suivi des jeunes agriculteurs après leur installation en Vendée, pour sécuriser leurs premières années.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "85"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vendee.fr/accompagnement-des-nouveaux-installes-en-agriculture",
+      "source": "https://www.vendee.fr/accompagnement-des-nouveaux-installes-en-agriculture",
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-vendee-fr-aide-au-parcours-installation-en-agriculture",
+      "titre": "Aide au parcours à l'installation (Vendée)",
+      "organisme": "Département de la Vendée",
+      "resume": "Le Département aide directement les jeunes agriculteurs qui s'installent en Vendée à réaliser leur plan d'entreprise, qui vérifie que le projet est viable.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "85"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vendee.fr/aide-au-parcours-installation-en-agriculture",
+      "source": "https://www.vendee.fr/aide-au-parcours-installation-en-agriculture",
+      "verifieLe": "2026-12-06"
     },
     {
       "id": "www-vendee-fr-aide-departementale-transformation-produits-agricoles",
@@ -107,7 +248,24 @@
       "dateLimite": null,
       "lien": "https://www.vendee.fr/aide-departementale-transformation-produits-agricoles",
       "source": "https://www.vendee.fr/aide-departementale-transformation-produits-agricoles",
-      "verifieLe": "2026-12-05"
+      "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "www-vendee-fr-soutien-departemental-agroforesterie-intra-parcellaire",
+      "titre": "Planter des arbres dans ses parcelles (Vendée)",
+      "organisme": "Département de la Vendée",
+      "resume": "Le Département soutient les projets d'agroforesterie, qui associent sur une même parcelle une production agricole et des arbres. Les conditions sont dans le règlement du Département.",
+      "themes": [
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "85"
+      },
+      "dateLimite": null,
+      "lien": "https://www.vendee.fr/soutien-departemental-agroforesterie-intra-parcellaire",
+      "source": "https://www.vendee.fr/soutien-departemental-agroforesterie-intra-parcellaire",
+      "verifieLe": "2026-12-06"
     }
   ]
 }
