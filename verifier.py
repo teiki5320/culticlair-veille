@@ -9,13 +9,23 @@ Le format est celui que lit l'appli (app/lib/aides/modeles_veille.dart du dépô
 
 import datetime
 import json
+import os
+import re
 import sys
+from urllib.parse import urlsplit
 
 VERSION = 1
 THEMES = {"installation", "materiel", "bio", "eau", "haies", "energie", "batiments", "elevage", "formation", "autres"}
 NIVEAUX = {"france", "region", "departement"}
 ORGANISMES = {"MSA", "Impôts"}
 CONDITIONS_ENTIERES = {"ageInstallationMax", "anneesDepuisInstallationMax"}
+CHUTE_MAX = 0.15  # part des aides encore ouvertes qui peut disparaître en une fois
+CHUTE_TOLEREE = 2  # deux aides de moins ne bloquent jamais (petite liste)
+
+# Les sites d'organismes publics nationaux (et leurs sous-domaines) ; les autres sites permis sont ceux de sources.md.
+SITES_OFFICIELS = {
+    "gouv.fr", "franceagrimer.fr", "msa.fr", "bpifrance.fr", "ademe.fr", "agencebio.org", "chambres-agriculture.fr",
+}
 CONDITIONS_OUI_NON = {"bio", "entrepreneurIndividuel", "employeur", "activiteAgricole"}
 
 
@@ -35,6 +45,22 @@ def texte(v):
 
 def lien(v):
     return texte(v) and v.startswith("https://") and len(v) > len("https://")
+
+
+def hote(url):
+    return (urlsplit(url).hostname or "").lower().removeprefix("www.")
+
+
+def sites_permis(chemin=None):
+    """Les sites officiels : la liste ci-dessus et ceux de sources.md (que seul un humain modifie)."""
+    chemin = chemin or os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources.md")
+    with open(chemin, encoding="utf-8") as f:
+        return SITES_OFFICIELS | {hote(u) for u in re.findall(r"https://[^\s)>`]+", f.read())}
+
+
+def site_officiel(url, sites):
+    h = hote(url)
+    return h in sites or any(h.endswith("." + s) for s in SITES_OFFICIELS)
 
 
 def _entete(donnees, cle):
@@ -73,8 +99,9 @@ def _ids_uniques(liste, erreurs):
         vus.add(i)
 
 
-def verifier_aides(donnees, ancien=None):
-    """Les raisons de refuser ce fichier d'aides (liste vide : il est bon). [ancien] : le fichier publié avant."""
+def verifier_aides(donnees, ancien=None, sites=None):
+    """Les raisons de refuser ce fichier d'aides (liste vide : il est bon). [ancien] : le fichier publié avant ;
+    [sites] : les sites officiels (sites_permis()), pour refuser tout lien ailleurs."""
     erreurs, liste = _entete(donnees, "aides")
     for n, a in enumerate(liste):
         nom = f"aide {n + 1}"
@@ -83,6 +110,9 @@ def verifier_aides(donnees, ancien=None):
             continue
         nom = f"aide {n + 1} ({a.get('id', '?')})"
         _communs(a, nom, erreurs)
+        for champ in ("lien", "source"):
+            if sites is not None and lien(a.get(champ)) and not site_officiel(a[champ], sites):
+                erreurs.append(f"{nom} : « {champ} » n'est pas sur un site officiel connu ({hote(a[champ])})")
         themes = a.get("themes")
         if not isinstance(themes, list) or not themes or any(t not in THEMES for t in themes):
             erreurs.append(f"{nom} : « themes » doit être une liste non vide parmi {sorted(THEMES)}")
@@ -99,9 +129,17 @@ def verifier_aides(donnees, ancien=None):
     if not liste:
         erreurs.append("la liste des aides est vide : rien n'est publié")
     if ancien is not None and isinstance(ancien, dict) and isinstance(ancien.get("aides"), list):
-        avant = len(ancien["aides"])
-        if avant and len(liste) * 2 < avant:
-            erreurs.append(f"la liste perd plus de la moitié des aides ({avant} → {len(liste)}) : rien n'est publié")
+        # Une aide dont la date est passée a le droit de partir ; les autres ne disparaissent pas en masse.
+        jour = donnees.get("misAJourLe") if isinstance(donnees, dict) else None
+        ouvertes = {
+            a.get("id") for a in ancien["aides"]
+            if isinstance(a, dict) and not (jour_valable(jour) and jour_valable(a.get("dateLimite")) and a["dateLimite"] < jour)
+        }
+        perdues = ouvertes - {a.get("id") for a in liste if isinstance(a, dict)}
+        if len(perdues) > max(CHUTE_TOLEREE, CHUTE_MAX * len(ouvertes)):
+            erreurs.append(
+                f"la liste perd {len(perdues)} aides encore ouvertes sur {len(ouvertes)} (15 % au plus) : rien n'est publié"
+            )
     return erreurs
 
 
@@ -151,10 +189,11 @@ def main(args):
     try:
         donnees = _lire(args[0])
         ancien = _lire(args[1]) if len(args) == 2 else None
+        sites = None if regles else sites_permis()
     except (OSError, ValueError) as e:
         print(f"Refusé : fichier illisible ({e}).")
         return 1
-    erreurs = verifier_regles(donnees) if regles else verifier_aides(donnees, ancien)
+    erreurs = verifier_regles(donnees) if regles else verifier_aides(donnees, ancien, sites)
     if erreurs:
         print("Refusé :")
         for e in erreurs:

@@ -5,7 +5,8 @@ et mes droits ». Tu passes une fois par semaine. Tu travailles seulement dans c
 
 ## Ce que tu ne fais jamais
 
-- Tu ne modifies jamais `regles.json`, `robot.md`, `sources.md`, `verifier.py`, `test_verifier.py` ni `README.md`.
+- Tu ne modifies jamais `regles.json`, `robot.md`, `sources.md`, `verifier.py`, `test_verifier.py`, `aides_ministere.py`,
+  `test_aides_ministere.py` ni `README.md`.
   Les règles d'impôts et de MSA s'écrivent à la main et sont relues par Jean.
 - Tu ne touches à aucun autre dépôt ni dossier (ni l'appli Culticlair, ni le dépôt `veille`, ni Phytoclair).
 - Tu n'inventes jamais un montant ni une date limite. Si la page officielle n'en donne pas, le champ reste vide
@@ -13,7 +14,10 @@ et mes droits ». Tu passes une fois par semaine. Tu travailles seulement dans c
 - Tu ne mets aucune donnée de ferme dans ce dossier (ni nom, ni SIRET, ni parcelle) : il ne contient que des
   informations publiques.
 - Tu ne crées aucun brouillon de mail dans Gmail et n'envoies aucun message.
-- Tu ne crées aucun compte et ne télécharges aucun fichier (PDF compris) : tu lis les pages.
+- Tu ne crées aucun compte et ne télécharges aucun fichier (PDF compris) : tu lis les pages. Seule exception : la
+  liste du ministère, que `aides_ministere.py` va chercher lui-même sur data.gouv.fr.
+- Tu n'écris et ne corriges jamais à la main une aide dont l'`id` commence par `aides-agri-` : elles viennent de la
+  liste du ministère et sont refaites par `aides_ministere.py`. Recopie-les telles quelles, avec `sourceMinistere`.
 
 ## À chaque passage
 
@@ -56,6 +60,9 @@ et mes droits ». Tu passes une fois par semaine. Tu travailles seulement dans c
    gardée telle quelle et tu l'écris dans le journal.
 6. Retire les aides closes : date limite passée, appel à projets terminé, page disparue.
 7. Écris le nouvel `aides.json` : `version` 1, `misAJourLe` = la date du jour, les aides triées par `id`.
+   Puis ajoute la liste officielle du ministère (elle sort chaque lundi) : `python3 -I aides_ministere.py`. Ce
+   programme écarte les aides closes et les doublons, écrit `aides.json` et sa propre section du journal. S'il répond
+   « Refusé », il n'a rien changé : note la raison dans le journal et continue avec la liste du ministère d'avant.
 8. Lance le vérificateur avec l'ancien fichier :
    `python3 -I verifier.py aides.json /tmp/ancien_aides.json`.
    - S'il répond « Refusé » : remets l'ancien fichier (`cp /tmp/ancien_aides.json aides.json`), écris la raison dans

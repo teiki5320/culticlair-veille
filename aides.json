@@ -1,6 +1,13 @@
 {
   "version": 1,
-  "misAJourLe": "2026-12-06",
+  "misAJourLe": "2026-12-26",
+  "sourceMinistere": {
+    "nom": "Aides publiques aux agriculteurs et agricultrices (ministère de l'Agriculture, Aides Agri)",
+    "lien": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+    "licence": "Licence Ouverte 2.0",
+    "donneesDu": "2026-12-21",
+    "fiches": 114
+  },
   "aides": [
     {
       "id": "agriculture-gouv-fr-aides-contre-la-predation",
@@ -50,6 +57,1653 @@
       "lien": "https://agriculture.gouv.fr/les-aides-surfaciques-au-developpement-rural",
       "source": "https://agriculture.gouv.fr/pac-politique-agricole-commune",
       "verifieLe": "2026-12-06"
+    },
+    {
+      "id": "aides-agri-1274",
+      "titre": "Remise des majorations et pénalités de retard",
+      "organisme": "MSA",
+      "resume": "Obtenez une remise totale ou partielle des pénalités appliquées sur vos cotisations MSA en retard, si vous traversez une période difficile. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/exploitant/aides-au-paiement-des-cotisations?p_p_id=com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_VJmDOWEvrOS2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_VJmDOWEvrOS2_read_more=4",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-29"
+    },
+    {
+      "id": "aides-agri-1381",
+      "titre": "GRETEA : Remboursement des commissions de garantie des prêts de consolidation",
+      "organisme": "FranceAgriMer",
+      "resume": "Faites-vous rembourser la commission de garantie de votre prêt de refinancement grâce au dispositif GRETEA, pour soulager la trésorerie de votre exploitation. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2027-02-26",
+      "lien": "https://www.franceagrimer.fr/aides/prets-de-consolidation-2026-prise-en-charge-des-commissions-de-garanties-operees-par-bpi",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-21"
+    },
+    {
+      "id": "aides-agri-1382",
+      "titre": "Le RSA pour les exploitants et les chefs d'entreprise agricoles",
+      "organisme": "MSA",
+      "resume": "Le RSA vous garantit un revenu minimum en cas de faibles revenus ou de difficultés, avec un accompagnement personnalisé. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/web/msa/rsa-exploitants-chefs-entreprises",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-03-31"
+    },
+    {
+      "id": "aides-agri-1385",
+      "titre": "Mes droits sociaux",
+      "organisme": "MSA",
+      "resume": "Vérifiez rapidement vos droits sociaux et profitez d’un accompagnement personnalisé de la MSA pour ne passer à côté d’aucune aide. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/rendez-vous-prestations",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-03-31"
+    },
+    {
+      "id": "aides-agri-1386",
+      "titre": "Aide aux investissements en exploitations pour la protection contre la sécheresse",
+      "organisme": "FranceAgriMer",
+      "resume": "Financer des équipements pour mieux gérer l’eau sur votre exploitation et renforcer votre résilience face aux épisodes de sécheresse. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "eau",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://www.franceagrimer.fr/aides/aide-aux-investissements-en-exploitations-pour-la-protection-contre-la-secheresse",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-06-02"
+    },
+    {
+      "id": "aides-agri-1387",
+      "titre": "Référencement fournisseur pour le programme Lait et Fruits à l'Ecole",
+      "organisme": "FranceAgriMer",
+      "resume": "Devenir Fournisseur éligible au programme Lait et Fruit à L'Ecole . Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.franceagrimer.fr/aides/referencement-fournisseur-pour-le-programme-lait-et-fruits-lecole",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-06-23"
+    },
+    {
+      "id": "aides-agri-1390",
+      "titre": "Plan de paiement échelonné des dettes fiscales et sociales",
+      "organisme": "Direction générale des finances publiques",
+      "resume": "Obtenez un plan de paiement échelonné pour vos dettes fiscales et sociales en cas de difficultés financières. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.impots.gouv.fr/professionnel/accompagnement-individualise-en-cas-de-difficultes-economiques-et-financieres",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-30"
+    },
+    {
+      "id": "aides-agri-1914",
+      "titre": "Aide aux travaux pour le raccordement à la fibre optique",
+      "organisme": "Agence de Services et de Paiements",
+      "resume": "Financer les travaux de raccordement votre logement ou votre exploitation à la fibre. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.asp.gouv.fr/aides/fibre-optique-aide-au-raccordement",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-27"
+    },
+    {
+      "id": "aides-agri-1916",
+      "titre": "Initiative nationale pour l’agriculture française (INAF)",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Accédez plus facilement à un prêt bancaire garanti jusqu’à 80 % par l’État et l’Europe pour financer vos projets agricoles. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2028-12-31",
+      "lien": "https://agriculture.gouv.fr/deploiement-operationnel-de-la-seconde-phase-de-linitiative-nationale-pour-lagriculture-francaise",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-29"
+    },
+    {
+      "id": "aides-agri-1917",
+      "titre": "Dispositif national d’accompagnement des projets et initiatives (DiNA) des coopératives d’utilisation de matériel agricole (CUMA)",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Un accompagnement financé pour aider votre CUMA à se projeter, se structurer et gagner en efficacité collective. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.legifrance.gouv.fr/circulaire/id/40474",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-30"
+    },
+    {
+      "id": "aides-agri-1920",
+      "titre": "Soutien Agri’ : les solutions de la MSA pour faire face aux crises agricoles",
+      "organisme": "MSA",
+      "resume": "Ne restez pas seul face aux crises : Soutien Agri’ vous aide à rebondir, pas à pas, pour préserver votre santé, votre activité et votre avenir. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/pass-agri",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-04-24"
+    },
+    {
+      "id": "aides-agri-1974",
+      "titre": "Agri Médiation Bretagne",
+      "organisme": "Chambre régionale d'agriculture de Bretagne",
+      "resume": "Retrouver un dialogue serein entre associés grâce à une médiation neutre et confidentielle. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": null,
+      "lien": "https://bretagne.chambres-agriculture.fr/detail-dossier/faire-appel-a-la-mediation-en-agriculture-une-solution-ciblee",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-17"
+    },
+    {
+      "id": "aides-agri-1982",
+      "titre": "Aide à l'assurance récolte",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Réduisez le coût de votre assurance récolte grâce à une aide couvrant 70 % de la part subventionnable de votre prime. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agriculture.gouv.fr/la-gestion-des-risques-en-agriculture",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-23"
+    },
+    {
+      "id": "aides-agri-2009",
+      "titre": "Aide nationale à l’arrachage définitif de vignes 2026 - demande de paiement",
+      "organisme": "FranceAgriMer",
+      "resume": "Vous avez été retenu pour l'aide à l'arrachage de vignes en 2026 ? Demandez le versement de vos 4 000 € par hectare arraché jusqu'au 30 juin 2027 à midi. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2027-06-30",
+      "lien": "https://www.franceagrimer.fr/aides/aide-nationale-larrachage-definitif-de-vignes-2026",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-16"
+    },
+    {
+      "id": "aides-agri-2011",
+      "titre": "Garantie Transmission Standard",
+      "organisme": "Bpifrance",
+      "resume": "Garantissez votre prêt pour reprendre ou transmettre une exploitation agricole en France. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bpifrance.fr/catalogue-offres/garantie-transmission-standard",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-03-03"
+    },
+    {
+      "id": "aides-agri-2012",
+      "titre": "Garantie Développement Standard",
+      "organisme": "Bpifrance",
+      "resume": "Garantissez votre prêt pour développer votre exploitation agricole. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bpifrance.fr/catalogue-offres/garantie-developpement-standard",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-04-03"
+    },
+    {
+      "id": "aides-agri-2013",
+      "titre": "Garantie Création Standard",
+      "organisme": "Bpifrance",
+      "resume": "Garantissez votre prêt pour créer ou installer votre exploitation agricole. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "installation"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bpifrance.fr/catalogue-offres/garantie-creation-standard",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-04-03"
+    },
+    {
+      "id": "aides-agri-2014",
+      "titre": "Garantie Renforcement de la Trésorerie Standard",
+      "organisme": "Bpifrance",
+      "resume": "Garantissez votre prêt pour renforcer la trésorerie de votre exploitation agricole. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bpifrance.fr/catalogue-offres/garantie-renforcement-de-la-tresorerie-standard",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-03-03"
+    },
+    {
+      "id": "aides-agri-2247",
+      "titre": "Activité partielle (chômage partiel ou chômage technique)",
+      "organisme": "Ministère du Travail",
+      "resume": "Obtenez une aide pour payer vos salariés quand votre exploitation doit réduire ou arrêter temporairement son activité. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23503",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-30"
+    },
+    {
+      "id": "aides-agri-2294",
+      "titre": "Aide à la distillation de crise - campagne 2026",
+      "organisme": "FranceAgriMer",
+      "resume": "Valorisez vos stocks de vins rouges et rosés invendus grâce à une aide exceptionnelle à la distillation, jusqu'au 13 janvier 2027. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2027-01-13",
+      "lien": "https://www.franceagrimer.fr/aides/aide-la-distillation-de-crise-2026",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-08"
+    },
+    {
+      "id": "aides-agri-2298",
+      "titre": "Mon Soutien Psy, accompagnement psychologique remboursé",
+      "organisme": "MSA",
+      "resume": "Consultez un psychologue et faites-vous rembourser jusqu'à 12 séances par an grâce au dispositif Mon soutien psy. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/sante/mon-soutien-psy",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-08-13"
+    },
+    {
+      "id": "aides-agri-2299",
+      "titre": "Aide au répit en cas d'épuisement professionnel",
+      "organisme": "MSA",
+      "resume": "Bénéficiez d’un accompagnement de la MSA et de solutions pour prendre du repos. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/soutien/se-faire-remplacer-pour-souffler",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-18"
+    },
+    {
+      "id": "aides-agri-2300",
+      "titre": "Délégués MSA, élus bénévoles de proximité",
+      "organisme": "MSA",
+      "resume": "Trouvez près de chez vous un délégué MSA : un agriculteur comme vous, bénévole, qui vous écoute et vous oriente vers les bonnes solutions. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://elusterritoires.msa.fr/#/search@46.8038857,2.0782319,5.51",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-08-13"
+    },
+    {
+      "id": "aides-agri-2301",
+      "titre": "Cellules de prévention du mal-être, accompagnement pluridisciplinaire MSA",
+      "organisme": "MSA",
+      "resume": "Bénéficiez d'un accompagnement confidentiel par une équipe de professionnels MSA si vous traversez une période de détresse ou de grande difficulté. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/soutien/accompagnement-proximite",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-18"
+    },
+    {
+      "id": "aides-agri-2302",
+      "titre": "Accompagnement vers le mieux-être au travail : Santé-Sécurité au Travail MSA",
+      "organisme": "MSA",
+      "resume": "Bénéficiez d'un accompagnement concret pour améliorer vos conditions de travail et prévenir les risques professionnels sur votre exploitation. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/sst/accompagnement-prevention",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-08-13"
+    },
+    {
+      "id": "aides-agri-2313",
+      "titre": "Prêt Flash Carburant",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Faites face à la hausse du carburant sans fragiliser la trésorerie de votre exploitation agricole, grâce à un prêt flash disponible dès le 13 avril 2026. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://flash.bpifrance.fr/carburant",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-05-28"
+    },
+    {
+      "id": "aides-agri-2315",
+      "titre": "Indemnisation des éleveurs bovins touchés par la tuberculose",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Bénéficiez d'une indemnisation revalorisée si vous êtes éleveur bovin et que des animaux ont été abattus sur ordre de l'administration dans le cadre de la lutte contre la tuberculose bovine. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://agriculture.gouv.fr/lutte-contre-la-tuberculose-bovine-annie-genevard-renforce-son-soutien-aux-eleveurs-et-revalorise",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-07"
+    },
+    {
+      "id": "aides-agri-2351",
+      "titre": "Aide au démarrage des associations foncières pastorales autorisées (AFP) et des groupements pastoraux (GP) agréés",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Alléger les frais de constitution de votre association foncière pastorale ou de votre groupement pastoral. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "elevage"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/R34691",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2484",
+      "titre": "Aide de 100 € pour les travailleurs « grands rouleurs »",
+      "organisme": "Direction générale des finances publiques",
+      "resume": "Touchez 100 € pour compenser la hausse du carburant si vous roulez beaucoup pour votre travail, jusqu'au 31 décembre 2026. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://www.impots.gouv.fr/actualite/aide-de-100-eu-pour-les-travailleurs-grands-rouleurs",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-05"
+    },
+    {
+      "id": "aides-agri-2485",
+      "titre": "Contrat Chaleur Renouvelable (CCR)",
+      "organisme": "ADEME",
+      "resume": "Financez en un seul contrat plusieurs installations de chaleur renouvelable sur vos sites. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/collectivites/aides-financieres/catalogue/2026/contrat-chaleur-renouvelable",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-08"
+    },
+    {
+      "id": "aides-agri-2570-d976",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "departement",
+        "code": "976"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r01",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "01"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r02",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "02"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r03",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "03"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r04",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "04"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r11",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "11"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r24",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r27",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r28",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r32",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r52",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r75",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r76",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r84",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2570-r94",
+      "titre": "Réalisation d'installations de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation de méthanisation pour valoriser vos déchets et produire de l'énergie renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/realisation-dinstallations-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-2572",
+      "titre": "Aide à l'achat d'engrais azotés",
+      "organisme": "FranceAgriMer",
+      "resume": "Touchez 50 à 70 € par tonne d'engrais azotés simples achetés entre juin et décembre 2026. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://www.franceagrimer.fr/aides/achat-dengrais-mineraux-azotes-simples",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-09"
+    },
+    {
+      "id": "aides-agri-2575",
+      "titre": "Mandat ad hoc",
+      "organisme": "Ministère de la Justice",
+      "resume": "Renégociez vos dettes sans publicité et sans perdre la main sur votre exploitation, avec l'appui du tribunal. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F22290",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-08"
+    },
+    {
+      "id": "aides-agri-2576",
+      "titre": "Règlement amiable agricole",
+      "organisme": "Ministère de la Justice",
+      "resume": "Négociez des délais et des remises de dettes avec vos créanciers, avec l'aide d'un conciliateur nommé par le tribunal. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://agriculture.gouv.fr/telecharger/91277",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-08"
+    },
+    {
+      "id": "aides-agri-2583",
+      "titre": "Prime d'activité",
+      "organisme": "MSA",
+      "resume": "Complétez chaque mois vos revenus si vous vivez modestement de votre exploitation. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/web/msa/prime-d-activite-faq",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-08-05"
+    },
+    {
+      "id": "aides-agri-2584",
+      "titre": "Aide d’urgence pour les victimes de violences conjugales",
+      "organisme": "MSA",
+      "resume": "Recevez sous quelques jours une aide financière pour vous éloigner d'un conjoint violent. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/famille/aide-urgence-victimes-violences-conjugales",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-08-05"
+    },
+    {
+      "id": "aides-agri-2585",
+      "titre": "Procédure de sauvegarde",
+      "organisme": "Ministère de la Justice",
+      "resume": "Gelez vos dettes et étalez-les jusqu'à 15 ans, avant même de ne plus pouvoir payer. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F22311",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-08"
+    },
+    {
+      "id": "aides-agri-2586",
+      "titre": "Redressement judiciaire",
+      "organisme": "Ministère de la Justice",
+      "resume": "Gelez vos dettes et étalez-les jusqu'à 15 ans, tout en continuant à faire tourner votre exploitation. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F22314",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-08"
+    },
+    {
+      "id": "aides-agri-2587",
+      "titre": "Liquidation judiciaire",
+      "organisme": "Ministère de la Justice",
+      "resume": "Mettez fin à votre activité de façon organisée, en vendant vos biens pour solder vos dettes. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F22330",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-08"
+    },
+    {
+      "id": "aides-agri-2588",
+      "titre": "Rétablissement professionnel",
+      "organisme": "Ministère de la Justice",
+      "resume": "Faites effacer vos dettes professionnelles sans vendre vos biens, si vous exploitez seul avec très peu d'actif. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F32095",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-10-08"
+    },
+    {
+      "id": "aides-agri-2695",
+      "titre": "Fonds de réarmement agricole",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Faites face à vos charges urgentes si votre exploitation a souffert de la sécheresse et de la canicule 2026. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://agriculture.gouv.fr/plus-d1-milliard-deuros-debloques-par-le-gouvernement-pour-soutenir-les-agriculteurs",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-18"
+    },
+    {
+      "id": "aides-agri-2722",
+      "titre": "Guichet unique de la haie",
+      "organisme": "Ministère de la Transition Écologique",
+      "resume": "Sécurisez votre arrachage de haie avec une seule déclaration en ligne. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.ecologie.gouv.fr/actualites/haies-regime-unique-mieux-proteger-simplifier-demarches",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-18"
+    },
+    {
+      "id": "aides-agri-699-r11",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "11"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r24",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r27",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r28",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r32",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r44",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "44"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r52",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r53",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r75",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-699-r76",
+      "titre": "Aides au réemploi des emballages",
+      "organisme": "ADEME",
+      "resume": "Financer le passage de vos emballages jetables à des emballages réutilisables. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2024/aides-reemploi-emballages-contenants?cible=79",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-716",
+      "titre": "Diag Eco-Flux",
+      "organisme": "Bpifrance",
+      "resume": "Réduisez vos coûts en énergie, eau et matières grâce à un accompagnement personnalisé pour votre entreprise. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://diag.bpifrance.fr/diag-eco-flux",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-04-02"
+    },
+    {
+      "id": "aides-agri-717",
+      "titre": "Diag Ecoconception",
+      "organisme": "Bpifrance",
+      "resume": "Un expert vous aide à éco-concevoir vos produits pour réduire votre impact et vos coûts. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://diag.bpifrance.fr/diag-eco-conception",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-04-02"
+    },
+    {
+      "id": "aides-agri-720",
+      "titre": "Entreprises engagées pour la nature",
+      "organisme": "Office français de la biodiversité",
+      "resume": "Valorisez vos actions pour la biodiversité et bénéficiez d’une reconnaissance officielle pour votre exploitation. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "haies"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://ofb.gouv.fr/entreprises-engagees-nature",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-05-11"
+    },
+    {
+      "id": "aides-agri-731-r01",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "01"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r02",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "02"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r03",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "03"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r04",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "04"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r06",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "06"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r11",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "11"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r24",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "24"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r27",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "27"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r28",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "28"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r32",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "32"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r52",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "52"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r53",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "53"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r75",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "75"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r76",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "76"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r84",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "84"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-731-r94",
+      "titre": "Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation",
+      "organisme": "ADEME",
+      "resume": "Faites financer jusqu'à 70 % l'étude qui vérifie si votre projet de méthanisation à la ferme est viable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "region",
+        "code": "94"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/etudes-de-diagnostic-et-daccompagnement-de-projet-dune-installation-de-methanisation",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-02"
+    },
+    {
+      "id": "aides-agri-755",
+      "titre": "Installation de pompes à chaleur solaire pour la production d’eau chaude",
+      "organisme": "ADEME",
+      "resume": "Financez votre pompe à chaleur solaire pour produire de l'eau chaude renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/installation-de-pompes-chaleur-solaire-pour-la-production-deau-chaude",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-756",
+      "titre": "Équipements pour l’approvisionnement de chaufferies bois du Fonds chaleur et/ou Plan de relance et/ou France 2030",
+      "organisme": "ADEME",
+      "resume": "Financez votre hangar ou votre séchoir à bois bûche, si votre bois alimente des chaufferies soutenues par l'État. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/2025/equipements-lapprovisionnement-chaufferies-bois-fonds-chaleur-plan-relance",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-01"
+    },
+    {
+      "id": "aides-agri-758",
+      "titre": "Installation de production d'eau chaude solaire thermique",
+      "organisme": "ADEME",
+      "resume": "Financez votre installation solaire thermique pour produire de l'eau chaude renouvelable. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2026-12-31",
+      "lien": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/installation-de-production-deau-chaude-solaire-thermique",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-08"
+    },
+    {
+      "id": "aides-agri-768",
+      "titre": "Prêt Action Climat",
+      "organisme": "Bpifrance",
+      "resume": "Financez vos équipements verts avec un prêt rapide, sans garantie, pour réduire vos coûts d’énergie et votre impact environnemental. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie",
+        "materiel"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.bpifrance.fr/catalogue-offres/transition-ecologique-et-energetique/pret-action-climat",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-04-02"
+    },
+    {
+      "id": "aides-agri-782",
+      "titre": "Déductions exceptionnelles pour les véhicules lourds utilisant des énergies propres",
+      "organisme": "Direction générale des finances publiques",
+      "resume": "Accéder à des avantages fiscaux lors de l'acquisition d'un véhicule lourd neuf avec des énergies propres. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://bofip.impots.gouv.fr/bofip/10079-PGP.html/identifiant=BOI-BIC-BASE-100-20-20250730",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-01"
+    },
+    {
+      "id": "aides-agri-791",
+      "titre": "Modulation des paiements en cas de difficultés de paiement des cotisations MSA",
+      "organisme": "MSA",
+      "resume": "Adaptez le montant et le rythme de vos cotisations MSA si vos revenus varient ou si vous anticipez une période difficile. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/exploitant/aides-au-paiement-des-cotisations",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-29"
+    },
+    {
+      "id": "aides-agri-792",
+      "titre": "Mise en place d’un échéancier de paiement pour vos cotisations",
+      "organisme": "MSA",
+      "resume": "Étalez le paiement de vos cotisations sociales si vous traversez une période difficile, en demandant un échéancier à votre MSA. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/employeurs/echeancier-paiement",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-29"
+    },
+    {
+      "id": "aides-agri-793",
+      "titre": "Prise en charge partielle de vos cotisations",
+      "organisme": "MSA",
+      "resume": "Faites prendre en charge une partie de vos cotisations MSA si vous traversez une crise de trésorerie grave et passagère. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/exploitant/aides-au-paiement-des-cotisations?p_p_id=com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_VJmDOWEvrOS2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_VJmDOWEvrOS2_read_more=3",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-07-29"
+    },
+    {
+      "id": "aides-agri-795",
+      "titre": "Agri'écoute, service d'écoute et de soutien psychologique 24h/24",
+      "organisme": "MSA",
+      "resume": "Parlez à un professionnel de santé, 24h/24, si vous traversez une période difficile. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://www.msa.fr/lfp/solidarite/prevention-suicide",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-18"
+    },
+    {
+      "id": "aides-agri-796",
+      "titre": "Aide à la Relance de l’Exploitation Agricole (AREA)",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Un coup de pouce pour redresser votre exploitation agricole en difficulté et retrouver une viabilité économique. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://mesdemarches.agriculture.gouv.fr/production-fili%C3%A8res/agriculteur-en-difficulte-demander-une-aide-a-la-relance-de-l-exploitation-agricole/",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-30"
+    },
+    {
+      "id": "aides-agri-797",
+      "titre": "Aide à la réinsertion professionnelle en faveur des exploitants en difficulté (ARP)",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Vous aider à quitter l’agriculture et préparer une nouvelle vie professionnelle en sécurisant votre départ et votre reconversion. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://info.agriculture.gouv.fr/boagri/instruction-C2007-2012/telechargement",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-01"
+    },
+    {
+      "id": "aides-agri-798",
+      "titre": "Audit Global d’Exploitation Agricole",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Financer un audit complet pour comprendre les difficultés de votre exploitation et trouver des solutions adaptées. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://mesdemarches.agriculture.gouv.fr/production-fili%C3%A8res/agriculteur-en-difficulte-demander-une-aide-a-l-audit-global-de-l-exploitation-agricole/",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-12-01"
+    },
+    {
+      "id": "aides-agri-799",
+      "titre": "Indemnisation de solidarité nationale (ISN) pour les pertes de récolte",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Recevez une indemnisation pour vos pertes de récolte exceptionnelles causées par le climat en métropole, même sans assurance récolte. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://agriculture.gouv.fr/la-gestion-des-risques-en-agriculture",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-10"
+    },
+    {
+      "id": "aides-agri-800",
+      "titre": "Indemnisation des calamités agricoles pour les pertes de fonds",
+      "organisme": "Ministère de l'Agriculture",
+      "resume": "Obtenez une indemnisation pour les dommages non assurables à votre outil de production après un événement climatique exceptionnel reconnu. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "autres"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": null,
+      "lien": "https://agriculture.gouv.fr/la-gestion-des-risques-en-agriculture",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-09-23"
+    },
+    {
+      "id": "aides-agri-page-c131a37a",
+      "titre": "Programme Opérationnel Fruits et Légumes",
+      "organisme": "FranceAgriMer",
+      "resume": "32 aides sur la même page officielle : Matériel spécifique d'assistance à la production conventionnelle et biologique au champ et dans l'exploitation ; Installation ou modernisation de systèmes d’irrigation et de gestion de l’eau ; Système de conduite et de taille ; Arrachages sur vergers et arbustes ; Paillages et pose de voiles ; Conversion en agriculture biologique ; Maintien en agriculture biologique ; Production intégrée ; Gestion des effluents de serres et forçage hors sol ; Équipements spécifiques sur l’exploitation et réglage du pulvérisateur afin de réduire le risque de pollutions par les produits phytosanitaires ; Mesure de gestion des effluents en station y compris première transformation ; Utilisation de moyens techniques à la production alternatifs à l'utilisation de produits phytosanitaires ; Limitation des risques de pollutions diffuses par les éléments fertilisants au niveau de l'exploitation ; Matériels destinés à la lutte biologique, à l'observation et au raisonnement ; Utilisation de moyens de la lutte biologique de type piégeages massifs et des produits de biocontrôle ; Utilisation d’auxiliaires de culture / macro-organismes ; Utilisation de plants greffés afin de réduire l'usage de produits chimiques ; Utilisation de semences et plants particuliers permettant de réduire l'usage des produits chimiques ; Utilisation de produits de biocontrôle comprenant des micro-organismes ; Inter-cultures permettant la lutte contre l'érosion, l’assainissement et l’amendement des sols, en zone non vulnérable. ; Mise en place d'un paillage végétal en vergers ; Mise en place d'un enherbement en verger ; Pollinisation biologique naturelle ; Couvert végétal favorisant la biodiversité dans la parcelle ; Aménagements favorables à la biodiversité ; Création de zones de régulation écologique (ZRE) ; Aménagements pour la qualité des paysages et l'intégration paysagères des installations ; Actions en faveur du développement des énergies renouvelables ; Replantation de vergers après un arrachage obligatoire pour raisons sanitaires ; Mise en place d'un paillage végétal, biodégradable ou réutilisable en culture maraîchère ; Serres et abris ; Extension et modernisation de serres et d’abris, matériels et équipements. Source : ministère de l'Agriculture, Aides Agri, liste du 21/12/2026.",
+      "themes": [
+        "bio",
+        "haies",
+        "energie"
+      ],
+      "perimetre": {
+        "niveau": "france"
+      },
+      "dateLimite": "2027-12-31",
+      "lien": "https://www.franceagrimer.fr/aides/programmes-operationnels-po-fruits-et-legumes-relevant-de-la-pac-2023-2027",
+      "source": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
+      "verifieLe": "2026-11-27"
     },
     {
       "id": "aides-redevances-eau-loire-bretagne-fr-home-aides-fiches-dispositif-12e-programme-agr-agr1-accompagnement-collectif-et-individuel-des-agriculteurs-html-r24",

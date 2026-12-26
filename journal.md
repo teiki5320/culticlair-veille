@@ -2,6 +2,109 @@
 
 Chaque passage du robot ajoute ici, en haut, ce qui a changé dans `aides.json`.
 
+## 2026-12-26 — liste du ministère (données du 21/12/2026, 114 fiches)
+
+- 289 aides en tout, dont 100 du ministère.
+- Ajoutée : Accompagnement vers le mieux-être au travail : Santé-Sécurité au Travail MSA.
+- Ajoutée : Activité partielle (chômage partiel ou chômage technique).
+- Ajoutée : Agri Médiation Bretagne.
+- Ajoutée : Agri'écoute, service d'écoute et de soutien psychologique 24h/24.
+- Ajoutée : Aide au démarrage des associations foncières pastorales autorisées (AFP) et des groupements pastoraux (GP) agréés.
+- Ajoutée : Aide au répit en cas d'épuisement professionnel.
+- Ajoutée : Aide aux investissements en exploitations pour la protection contre la sécheresse.
+- Ajoutée : Aide aux travaux pour le raccordement à la fibre optique.
+- Ajoutée : Aide de 100 € pour les travailleurs « grands rouleurs ».
+- Ajoutée : Aide d’urgence pour les victimes de violences conjugales.
+- Ajoutée : Aide nationale à l’arrachage définitif de vignes 2026 - demande de paiement.
+- Ajoutée : Aide à l'achat d'engrais azotés.
+- Ajoutée : Aide à l'assurance récolte.
+- Ajoutée : Aide à la Relance de l’Exploitation Agricole (AREA).
+- Ajoutée : Aide à la distillation de crise - campagne 2026.
+- Ajoutée : Aide à la réinsertion professionnelle en faveur des exploitants en difficulté (ARP).
+- Ajoutée : Aides au réemploi des emballages (10 régions).
+- Ajoutée : Audit Global d’Exploitation Agricole.
+- Ajoutée : Cellules de prévention du mal-être, accompagnement pluridisciplinaire MSA.
+- Ajoutée : Contrat Chaleur Renouvelable (CCR).
+- Ajoutée : Diag Eco-Flux.
+- Ajoutée : Diag Ecoconception.
+- Ajoutée : Dispositif national d’accompagnement des projets et initiatives (DiNA) des coopératives d’utilisation de matériel agricole (CUMA).
+- Ajoutée : Déductions exceptionnelles pour les véhicules lourds utilisant des énergies propres.
+- Ajoutée : Délégués MSA, élus bénévoles de proximité.
+- Ajoutée : Entreprises engagées pour la nature.
+- Ajoutée : Fonds de réarmement agricole.
+- Ajoutée : GRETEA : Remboursement des commissions de garantie des prêts de consolidation.
+- Ajoutée : Garantie Création Standard.
+- Ajoutée : Garantie Développement Standard.
+- Ajoutée : Garantie Renforcement de la Trésorerie Standard.
+- Ajoutée : Garantie Transmission Standard.
+- Ajoutée : Guichet unique de la haie.
+- Ajoutée : Indemnisation de solidarité nationale (ISN) pour les pertes de récolte.
+- Ajoutée : Indemnisation des calamités agricoles pour les pertes de fonds.
+- Ajoutée : Indemnisation des éleveurs bovins touchés par la tuberculose.
+- Ajoutée : Initiative nationale pour l’agriculture française (INAF).
+- Ajoutée : Installation de pompes à chaleur solaire pour la production d’eau chaude.
+- Ajoutée : Installation de production d'eau chaude solaire thermique.
+- Ajoutée : Le RSA pour les exploitants et les chefs d'entreprise agricoles.
+- Ajoutée : Liquidation judiciaire.
+- Ajoutée : Mandat ad hoc.
+- Ajoutée : Mes droits sociaux.
+- Ajoutée : Mise en place d’un échéancier de paiement pour vos cotisations.
+- Ajoutée : Modulation des paiements en cas de difficultés de paiement des cotisations MSA.
+- Ajoutée : Mon Soutien Psy, accompagnement psychologique remboursé.
+- Ajoutée : Plan de paiement échelonné des dettes fiscales et sociales.
+- Ajoutée : Prime d'activité.
+- Ajoutée : Prise en charge partielle de vos cotisations.
+- Ajoutée : Procédure de sauvegarde.
+- Ajoutée : Programme Opérationnel Fruits et Légumes.
+- Ajoutée : Prêt Action Climat.
+- Ajoutée : Prêt Flash Carburant.
+- Ajoutée : Redressement judiciaire.
+- Ajoutée : Remise des majorations et pénalités de retard.
+- Ajoutée : Règlement amiable agricole.
+- Ajoutée : Réalisation d'installations de méthanisation (15 régions).
+- Ajoutée : Référencement fournisseur pour le programme Lait et Fruits à l'Ecole.
+- Ajoutée : Rétablissement professionnel.
+- Ajoutée : Soutien Agri’ : les solutions de la MSA pour faire face aux crises agricoles.
+- Ajoutée : Équipements pour l’approvisionnement de chaufferies bois du Fonds chaleur et/ou Plan de relance et/ou France 2030.
+- Ajoutée : Études de diagnostic et d'accompagnement de projet d'une installation de méthanisation (16 régions).
+- Pas reprise (close) : ACT - Programme Volontaire Français (depuis le 30/06/2026).
+- Pas reprise (close) : Aide aux investissements matériels dans les entreprises de distillation de plantes à parfum, aromatiques et médicinales (PPAM) (depuis le 30/04/2026).
+- Pas reprise (close) : Aide aux investissements matériels dans les entreprises de première transformation des plantes à parfum, aromatiques et médicinales (PPAM), hors distillation (depuis le 30/04/2026).
+- Pas reprise (close) : Aide aux investissements matériels dans les exploitations agricoles produisant des plantes à parfum, aromatiques et médicinales (PPAM) (depuis le 30/04/2026).
+- Pas reprise (close) : Aide pour la plantation des vergers de fruits à cidre (depuis le 31/07/2026).
+- Pas reprise (close) : Aide à la protection des troupeaux contre la prédation du loup et de l’ours - Appel à projet 2026 (depuis le 31/07/2026).
+- Pas reprise (close) : Aide à la restructuration et à la reconversion du vignoble – Campagne 2025-2026 (depuis le 19/05/2026).
+- Pas reprise (close) : Appel à projets : « Résilience et Capacités Agroalimentaires 2030 » (depuis le 11/03/2026).
+- Pas reprise (close) : Fonds Avenir Bio, Appel à projets 2026 (depuis le 22/06/2026).
+- Pas reprise (close) : Investissement vitivinicole – Appel à projets 2026 (depuis le 03/04/2026).
+- Pas reprise (close) : Promotion des vins sur les marchés des pays tiers, appel à projets 2026 (depuis le 04/11/2026).
+- Pas reprise (close) : Rénovation des vergers arboricoles, campagnes 2026-2027 et 2027-2028 (depuis le 08/09/2026).
+- Pas reprise (close) : Soutien aux investissements de solutions innovantes d’agroéquipements du verger (depuis le 31/07/2026).
+- Pas reprise (déjà chez nous) : Mesures agroenvironnementales et climatiques (MAEC).
+- Pas reprise (déjà chez nous) : Remboursement de 15 centimes par litre sur le GNR agricole.
+- Pas reprise (site non officiel) : Accompagnement gratuit par les Agences Locales de l'Énergie et du Climat (ALEC) (www.federation-flame.org).
+- Pas reprise (site non officiel) : Bénéficier du Label de la Fondation du patrimoine pour financer un projet de restauration (www.fondation-patrimoine.org).
+- Pas reprise (site non officiel) : Communauté du Coq Vert (lecoqvert.fr).
+- Pas reprise (site non officiel) : MOOC Entreprise et biodiversité (mooc.formation.lpo.fr).
+- Pas reprise (site non officiel) : Réseau RÉAGIR – Réseau d’Écoute, d’Accompagnement et de Gestion des Incidents et des Risques (reagir-en-agriculture.fr).
+- Pas reprise (site non officiel) : Volontariat Territorial en Entreprise Vert (VTE Vert) (www.vte-france.fr).
+- Page qui n'a pas répondu, aide gardée : https://eau-grandsudouest.fr/aides-financieres/agriculture-accompagnement-filieres-agricoles
+- Page qui n'a pas répondu, aide gardée : https://elusterritoires.msa.fr/#/search@46.8038857,2.0782319,5.51
+- Page qui n'a pas répondu, aide gardée : https://entreprendre.service-public.gouv.fr/vosdroits/F22290
+- Page qui n'a pas répondu, aide gardée : https://var.fr/fr/l-engagement-aupr%C3%A8s-des-fili%C3%A8res-agricoles-et-foresti%C3%A8res-de-niche
+- Page qui n'a pas répondu, aide gardée : https://www.bpifrance.fr/catalogue-offres/garantie-creation-standard
+- Page qui n'a pas répondu, aide gardée : https://www.bpifrance.fr/catalogue-offres/garantie-developpement-standard
+- Page qui n'a pas répondu, aide gardée : https://www.bpifrance.fr/catalogue-offres/garantie-renforcement-de-la-tresorerie-standard
+- Page qui n'a pas répondu, aide gardée : https://www.bpifrance.fr/catalogue-offres/garantie-transmission-standard
+- Page qui n'a pas répondu, aide gardée : https://www.bpifrance.fr/catalogue-offres/transition-ecologique-et-energetique/pret-action-climat
+- Page qui n'a pas répondu, aide gardée : https://www.eau-seine-normandie.fr/agriculteurs/aides-financieres-du-programme-eau-climat-biodiversite
+- Page qui n'a pas répondu, aide gardée : https://www.europe-guyane.fr/programmes/feader/le-programme-psn-feader-23-27/
+- Page qui n'a pas répondu, aide gardée : https://www.haute-garonne.fr/aide-departementale-aux-nouveaux-installes-agricoles
+- Page qui n'a pas répondu, aide gardée : https://www.haute-garonne.fr/aide-departementale-aux-petits-investissements-agricoles
+- Page qui n'a pas répondu, aide gardée : https://www.legifrance.gouv.fr/circulaire/id/40474
+- Page qui n'a pas répondu, aide gardée : https://www.mayotte.fr/actualite/mwana-credits-un-nouveau-soutien-concret-pour-lagriculture-mahoraise
+- Page qui n'a pas répondu, aide gardée : https://www.paysdelaloire.fr/les-aides/pass-bio-et-suivi-bio-appui-technique-pour-la-conversion-en-agriculture-biologique
+
 ## 2026-12-06 (passe sur toute la France)
 
 - Passe unique faite à la main par Claude, à la demande de Jean : la veille couvre maintenant toute la France (sources.md réécrit). La veille du lundi est en pause jusqu'à la sortie de l'appli.

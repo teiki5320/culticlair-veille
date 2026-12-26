@@ -90,10 +90,33 @@ class TestAides(unittest.TestCase):
             changer(f["aides"][0])
             self.assertTrue(verifier.verifier_aides(f), f["aides"][0])
 
-    def test_liste_divisee_par_deux_refusee(self):
+    def test_liste_qui_perd_plus_de_15_pour_cent_refusee(self):
+        ancien = fichier(100)
+        self.assertTrue(verifier.verifier_aides(fichier(84), ancien))
+        self.assertEqual(verifier.verifier_aides(fichier(85), ancien), [])
+        # Petite liste : deux aides de moins passent, trois non.
+        self.assertEqual(verifier.verifier_aides(fichier(8), fichier(10)), [])
+        self.assertTrue(verifier.verifier_aides(fichier(7), fichier(10)))
+
+    def test_des_ids_tous_changes_ne_passent_pas_pour_une_liste_stable(self):
+        autre = fichier(10)
+        for a in autre["aides"]:
+            a["id"] += "-bis"
+        self.assertTrue(verifier.verifier_aides(autre, fichier(10)))
+
+    def test_aides_closes_peuvent_partir(self):
         ancien = fichier(10)
-        self.assertTrue(verifier.verifier_aides(fichier(4), ancien))
-        self.assertEqual(verifier.verifier_aides(fichier(5), ancien), [])
+        for a in ancien["aides"][4:]:
+            a["dateLimite"] = "2026-12-04"  # la veille du nouveau fichier
+        self.assertEqual(verifier.verifier_aides(fichier(4), ancien), [])
+
+    def test_site_non_officiel_refuse(self):
+        sites = verifier.sites_permis()
+        self.assertEqual(verifier.verifier_aides(fichier(), sites=sites), [])
+        for faux in ("https://exemple-gouv.fr/x", "https://gouv.fr.exemple.com/x", "https://aides.exemple.org/x"):
+            f = fichier()
+            f["aides"][0]["lien"] = faux
+            self.assertTrue(verifier.verifier_aides(f, sites=sites), faux)
 
     def test_liste_vide_refusee(self):
         self.assertTrue(verifier.verifier_aides(fichier(0)))
@@ -138,7 +161,7 @@ class TestLigneDeCommande(unittest.TestCase):
             self.assertEqual(self.lancer(bon).returncode, 0)
             r = self.lancer(bon, ancien)
             self.assertEqual(r.returncode, 1)
-            self.assertIn("moitié", r.stdout + r.stderr)
+            self.assertIn("encore ouvertes", r.stdout + r.stderr)
             self.assertEqual(self.lancer(mauvais).returncode, 1)
             regl = os.path.join(d, "regles.json")
             with open(regl, "w", encoding="utf-8") as f:
