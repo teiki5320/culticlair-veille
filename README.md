@@ -20,6 +20,8 @@ tirées de pages officielles.
 | `aides_ministere.py` | Ajoute la liste officielle « Aides publiques aux agriculteurs » du ministère de l'Agriculture (Aides Agri, data.gouv.fr, Licence Ouverte 2.0, chaque lundi) | à la main |
 | `test_aides_ministere.py` | Ses tests : `python3 -I test_aides_ministere.py` | à la main |
 | `test_verifier.py` | Les tests du vérificateur : `python3 -I test_verifier.py` | à la main |
+| `controler.py` | Le contrôle de chaque jour : liste en ligne, pages officielles, prochaine version à blanc ; ne publie rien | à la main |
+| `test_controler.py` | Ses tests : `python3 -I test_controler.py` | à la main |
 | `.nojekyll` | Pour que GitHub Pages serve les fichiers tels quels | — |
 
 ## Vérifier avant de publier
@@ -42,6 +44,20 @@ python3 -I aides_ministere.py           # écrit aides.json et journal.md, ou re
 
 Nos aides ne changent pas ; celles du ministère ont un `id` en `aides-agri-…`, leur source et la date de la liste dans
 le résumé. `sourceMinistere`, en tête de `aides.json`, donne la licence et la date ; l'appli ignore ce champ.
+
+## Le contrôle de chaque jour
+
+```
+python3 -I controler.py resultat.json --proposition dossier   # contrôle, et prépare la prochaine version dans ce dossier
+python3 -I controler.py resultat.json --erreurs-glissees      # prouve que des erreurs glissées exprès sont attrapées
+```
+
+Il dit « bon », « probleme » ou « pas-verifie ». Il ne publie rien. Pour publier une proposition : relire
+`differences.md`, copier `aides.json` ici, puis `python3 -I verifier.py aides.json aides-avant.json`. Pour revenir en
+arrière : remettre `aides-avant.json`, ou `git revert` du commit ; l'appli et le site acceptent une liste plus ancienne.
+
+Il ne lit pas ce que disent les pages : un montant qui change sur une page officielle ne se voit qu'à la relecture. Les
+sites qui refusent les robots sont écrits « n'a pas répondu » et comptés à part.
 
 ## Format
 
