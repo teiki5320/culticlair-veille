@@ -11,7 +11,7 @@ tirées de pages officielles.
 
 | Fichier | Ce qu'il contient | Qui le modifie |
 |---|---|---|
-| `aides.json` | Les aides ouvertes aux exploitations agricoles (toute la France : sites nationaux, régions, départements, agences de l'eau), avec leur page officielle | le robot, chaque semaine |
+| `aides.json` | Les aides ouvertes aux exploitations agricoles (toute la France : sites nationaux, régions, départements, agences de l'eau), avec leur page officielle | `publier.py`, chaque soir s'il y a du nouveau |
 | `regles.json` | Les réductions MSA et crédits d'impôts que l'appli compare au profil de la ferme | à la main seulement, relu par Jean |
 | `journal.md` | Ce qui a changé à chaque passage du robot | le robot |
 | `sources.md` | Les pages officielles que le robot lit | à la main (Jean peut la corriger) |
@@ -20,7 +20,9 @@ tirées de pages officielles.
 | `aides_ministere.py` | Ajoute la liste officielle « Aides publiques aux agriculteurs » du ministère de l'Agriculture (Aides Agri, data.gouv.fr, Licence Ouverte 2.0, chaque lundi) | à la main |
 | `test_aides_ministere.py` | Ses tests : `python3 -I test_aides_ministere.py` | à la main |
 | `test_verifier.py` | Les tests du vérificateur : `python3 -I test_verifier.py` | à la main |
-| `controler.py` | Le contrôle de chaque jour : liste en ligne, pages officielles, prochaine version à blanc ; ne publie rien | à la main |
+| `controler.py` | Le contrôle de chaque jour : liste en ligne, pages officielles, prochaine version préparée ; ne publie rien | à la main |
+| `publier.py` | Met en ligne cette version si tout est bon, relit la page, et revient en arrière si elle est abîmée (chaque soir, lancé par le Studio) | à la main |
+| `test_publier.py` | Ses tests, sur un faux GitHub : `python3 -I test_publier.py` | à la main |
 | `test_controler.py` | Ses tests : `python3 -I test_controler.py` | à la main |
 | `.nojekyll` | Pour que GitHub Pages serve les fichiers tels quels | — |
 

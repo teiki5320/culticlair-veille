@@ -44,7 +44,7 @@ class Controle(unittest.TestCase):
     def test_bon_et_proposition_sans_changement(self):
         r, p = self.passer()
         self.assertEqual(r["etat"], "bon", r)
-        self.assertEqual(set(r), {"quand", "etat", "resume", "details"})
+        self.assertEqual(set(r), {"quand", "etat", "resume", "details", "reglable"})
         self.assertEqual(p.nouveau["aides"], self.pub["aides"])
 
     def test_page_disparue(self):

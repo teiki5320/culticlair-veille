@@ -1,10 +1,11 @@
-"""Contrôle quotidien des aides publiées, et nouvelle version préparée à blanc. Ne publie rien, ne modifie rien ici.
+"""Contrôle quotidien des aides publiées, et préparation de la version suivante. Ne publie rien : c'est publier.py.
 
     python3 -I controler.py resultat.json                          contrôle la liste en ligne
     python3 -I controler.py resultat.json --proposition dossier    et prépare la prochaine version dans ce dossier
     python3 -I controler.py resultat.json --erreurs-glissees       prouve que des erreurs glissées exprès sont attrapées
 
-Résultat : {"quand", "etat": "bon" | "probleme" | "pas-verifie", "resume", "details": []}. Code 0, 1 ou 2.
+Résultat : {"quand", "etat": "bon" | "probleme" | "pas-verifie", "resume", "details": [],
+"reglable": bool}. Code 0, 1 ou 2. « reglable » : la mise en ligne de la proposition suffit à régler le problème.
 
 Le dossier de proposition reçoit `aides.json` (la version proposée, passée par verifier.py), `aides-avant.json` (la liste
 en ligne, pour revenir en arrière) et `differences.md`. Une proposition refusée n'y laisse que la raison.
@@ -120,7 +121,7 @@ def voir_pages(urls, lire=lire_page, pause=1.0, duree=DUREE_PAGES_S):
     return etats
 
 
-# --- La nouvelle version, à blanc -------------------------------------------------------------------------------------
+# --- La nouvelle version ----------------------------------------------------------------------------------------------
 
 
 def contenu(a):
@@ -179,7 +180,7 @@ def ecrire_proposition(dossier, proposition, resultat):
     if proposition:
         fichiers = {"aides.json": proposition.nouveau, "aides-avant.json": proposition.avant}
         lignes = proposition.changements or ["Aucun changement."]
-        texte = "\n".join([f"# Version proposée le {proposition.nouveau['misAJourLe']}, pas publiée", "",
+        texte = "\n".join([f"# Version proposée le {proposition.nouveau['misAJourLe']}, préparée par controler.py", "",
                            f"{len(proposition.avant['aides'])} aides en ligne, {len(proposition.nouveau['aides'])} proposées.", "",
                            *(f"- {x}" for x in lignes), "",
                            "Revenir en arrière : remettre `aides-avant.json` à la place d'`aides.json` et le publier.", ""])
@@ -212,7 +213,8 @@ def controler(monde, local, sites):
         details = [*problemes, *inconnus, *infos]
         if len(details) > DETAILS_MAX:
             details = details[:DETAILS_MAX] + [f"… et {len(details) - DETAILS_MAX} autres"]
-        return {"quand": quand, "etat": etat, "resume": resume, "details": details}, proposition
+        reglable = proposition is not None and all(p.startswith(("Page d'aide disparue", "La liste du ministère du ")) for p in problemes)
+        return {"quand": quand, "etat": etat, "resume": resume, "details": details, "reglable": reglable}, proposition
 
     # 1. La liste en ligne : sa forme, ses sites, et rien de perdu
     try:
@@ -257,7 +259,7 @@ def controler(monde, local, sites):
             infos.append(f"Page de lecture disparue (la page de l'aide répond) : {u}")
     infos += [f"N'a pas répondu, aide gardée : {u}" for u in toutes if etats[u] == "muette"]
 
-    # 4. La nouvelle version, à blanc
+    # 4. La nouvelle version
     proposition = None
     try:
         proposition, donnees_du = proposer(pub, monde, etats, sites)
@@ -419,7 +421,7 @@ def main(args):
             r, proposition = controler(monde, local, sites)
             regles = verifier.verifier_regles(json.loads(lire_en_ligne("regles.json")))
             if regles:
-                r.update(etat="probleme", resume=f"Les règles MSA et impôts en ligne ont un défaut : {regles[0]}. {r['resume']}")
+                r.update(etat="probleme", reglable=False, resume=f"Les règles MSA et impôts en ligne ont un défaut : {regles[0]}. {r['resume']}")
                 r["details"] = regles + r["details"]
     except Exception as e:  # noqa: BLE001 - un bogue ici ne doit jamais passer pour « bon »
         proposition = None
