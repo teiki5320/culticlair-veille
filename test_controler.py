@@ -44,8 +44,13 @@ class Controle(unittest.TestCase):
     def test_bon_et_proposition_sans_changement(self):
         r, p = self.passer()
         self.assertEqual(r["etat"], "bon", r)
-        self.assertEqual(set(r), {"quand", "etat", "resume", "details", "reglable"})
+        self.assertEqual(set(r), {"quand", "etat", "resume", "details", "publiable", "reglable"})
         self.assertEqual(p.nouveau["aides"], self.pub["aides"])
+
+    def test_relecture_en_retard_n_empeche_pas_de_publier(self):
+        jour = (datetime.date.fromisoformat(JOUR) + datetime.timedelta(days=40)).isoformat()
+        r, p = self.passer(jour=jour, donnees_du=jour)
+        self.assertEqual((r["etat"], r["publiable"], r["reglable"]), ("probleme", True, False), r["resume"])
 
     def test_page_disparue(self):
         u = self.pub["aides"][-1]["lien"]

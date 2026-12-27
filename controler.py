@@ -5,7 +5,7 @@
     python3 -I controler.py resultat.json --erreurs-glissees       prouve que des erreurs glissées exprès sont attrapées
 
 Résultat : {"quand", "etat": "bon" | "probleme" | "pas-verifie", "resume", "details": [],
-"reglable": bool}. Code 0, 1 ou 2. « reglable » : la mise en ligne de la proposition suffit à régler le problème.
+"publiable": bool, "reglable": bool}. Code 0, 1 ou 2. « publiable » : une version suivante est prête. « reglable » : la mise en ligne de la proposition suffit à régler le problème.
 
 Le dossier de proposition reçoit `aides.json` (la version proposée, passée par verifier.py), `aides-avant.json` (la liste
 en ligne, pour revenir en arrière) et `differences.md`. Une proposition refusée n'y laisse que la raison.
@@ -214,7 +214,7 @@ def controler(monde, local, sites):
         if len(details) > DETAILS_MAX:
             details = details[:DETAILS_MAX] + [f"… et {len(details) - DETAILS_MAX} autres"]
         reglable = proposition is not None and all(p.startswith(("Page d'aide disparue", "La liste du ministère du ")) for p in problemes)
-        return {"quand": quand, "etat": etat, "resume": resume, "details": details, "reglable": reglable}, proposition
+        return {"quand": quand, "etat": etat, "resume": resume, "details": details, "publiable": proposition is not None, "reglable": reglable}, proposition
 
     # 1. La liste en ligne : sa forme, ses sites, et rien de perdu
     try:
