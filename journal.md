@@ -2,6 +2,11 @@
 
 Chaque passage du robot ajoute ici, en haut, ce qui a changé dans `aides.json`.
 
+## 2026-12-28 — mise à jour automatique (données du ministère du 2026-12-28)
+
+- 333 aides en tout.
+- Retirée : Irrigation et stockage d'eau à la ferme (Île-de-France) (www-iledefrance-fr-aides-et-appels-a-projets-feader-aide-aux-infrastructures-hydrauliques-sur-les-exploitations-7301-20262027)
+
 ## 2026-12-27 — relecture des pages officielles
 
 - 234 aides à nous : 46 ajoutées, 1 retirée, 14 modifiées. 280 pages lues sur 324.
