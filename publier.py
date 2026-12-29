@@ -1,4 +1,4 @@
-"""Met en ligne la version des aides préparée par controler.py (accord de Jean : 05/12/2026, puis « tout lancer », 27/12/2026).
+"""Met en ligne la version des aides préparée par controler.py (accord du propriétaire : 05/12/2026, puis « tout lancer », 27/12/2026).
 
     python3 -I publier.py dossier_de_la_proposition resultat.json
 

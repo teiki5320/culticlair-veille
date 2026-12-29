@@ -12,9 +12,9 @@ tirées de pages officielles.
 | Fichier | Ce qu'il contient | Qui le modifie |
 |---|---|---|
 | `aides.json` | Les aides ouvertes aux exploitations agricoles (toute la France : sites nationaux, régions, départements, agences de l'eau), avec leur page officielle | `publier.py`, chaque soir s'il y a du nouveau |
-| `regles.json` | Les réductions MSA et crédits d'impôts que l'appli compare au profil de la ferme | à la main seulement, relu par Jean |
+| `regles.json` | Les réductions MSA et crédits d'impôts que l'appli compare au profil de la ferme | à la main seulement, relu par le propriétaire |
 | `journal.md` | Ce qui a changé à chaque passage du robot | le robot |
-| `sources.md` | Les pages officielles que le robot lit | à la main (Jean peut la corriger) |
+| `sources.md` | Les pages officielles que le robot lit | à la main (le propriétaire peut la corriger) |
 | `robot.md` | La consigne du robot | à la main |
 | `verifier.py` | Le vérificateur : un fichier refusé n'est jamais publié | à la main |
 | `aides_ministere.py` | Ajoute la liste officielle « Aides publiques aux agriculteurs » du ministère de l'Agriculture (Aides Agri, data.gouv.fr, Licence Ouverte 2.0, chaque lundi) | à la main |

@@ -2,7 +2,7 @@
 
 Une page par organisme, la plus stable possible (une liste d'aides plutôt qu'un appel à projets daté). Toute la
 France : les sites nationaux, les 18 régions, les 101 départements, les agences de l'eau. Pages trouvées et
-vérifiées le 2026-12-06 (elles répondaient `200`, sauf mention « NON vérifiée »). Jean peut corriger cette liste ; le
+vérifiées le 2026-12-06 (elles répondaient `200`, sauf mention « NON vérifiée »). Le propriétaire peut corriger cette liste ; le
 robot ne la modifie jamais.
 
 - Le code entre parenthèses dans le titre d'une section est le code INSEE à mettre dans `perimetre`.

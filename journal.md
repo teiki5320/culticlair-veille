@@ -269,7 +269,7 @@ Pages sans réponse utile : telepac ; Région Sud (2 pages) ; Alpes-de-Haute-Pro
 
 ## 2026-12-06 (passe sur toute la France)
 
-- Passe unique faite à la main par Claude, à la demande de Jean : la veille couvre maintenant toute la France (sources.md réécrit). La veille du lundi est en pause jusqu'à la sortie de l'appli.
+- Passe unique faite à la main par Claude, à la demande du propriétaire : la veille couvre maintenant toute la France (sources.md réécrit). La veille du lundi est en pause jusqu'à la sortie de l'appli.
 - Ajoutées : 174 aides ; total 189. Les aides des agences de l'eau ont une entrée par région couverte (« Seulement pour les fermes du bassin … » quand la région n'est couverte qu'en partie).
 - France entière (2) : Aide au gazole non routier pour les agriculteurs ; Aides bio, zones défavorisées et mesures agroenvironnementales.
 - Auvergne-Rhône-Alpes (14) : Achat de cheptel à l'installation ; Aide aux agriculteurs victimes d'actes de malveillance ; Aides de l'agence de l'eau pour les agriculteurs (Adour-Garonne) ; Aides de l'agence de l'eau pour les agriculteurs (Rhône-Méditerranée-Corse) ; Conseil pour changer de pratiques (dont pesticides) ; Conversion bio et mesures agroenvironnementales ; Développer la vente directe ; Efficacité énergétique des exploitations ; Intégration paysagère des bâtiments agricoles ; Investir dans les exploitations d'élevage ; Matériel pour moins d'engrais et de pesticides ; Mise aux normes des élevages et économies d'eau ; Paiements pour services environnementaux (eau) ; Qualité des productions ligériennes.
@@ -309,5 +309,5 @@ Pages sans réponse utile : telepac ; Région Sud (2 pages) ; Alpes-de-Haute-Pro
 
 ## 2026-12-05
 
-- Liste de départ écrite à la main d'après les pages officielles, relue par Jean avant la mise en ligne.
-- Règles : crédit d'impôt HVE retiré à la demande de Jean (il ne vaut que pour une certification obtenue au plus tard en 2026).
+- Liste de départ écrite à la main d'après les pages officielles, relue par le propriétaire avant la mise en ligne.
+- Règles : crédit d'impôt HVE retiré à la demande du propriétaire (il ne vaut que pour une certification obtenue au plus tard en 2026).

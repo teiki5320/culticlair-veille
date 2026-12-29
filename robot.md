@@ -7,7 +7,7 @@ et mes droits ». Tu passes une fois par semaine. Tu travailles seulement dans c
 
 - Tu ne modifies jamais `regles.json`, `robot.md`, `sources.md`, `verifier.py`, `test_verifier.py`, `aides_ministere.py`,
   `test_aides_ministere.py`, `controler.py`, `test_controler.py`, `publier.py`, `test_publier.py` ni `README.md`.
-  Les règles d'impôts et de MSA s'écrivent à la main et sont relues par Jean.
+  Les règles d'impôts et de MSA s'écrivent à la main et sont relues par le propriétaire.
 - Tu ne touches à aucun autre dépôt ni dossier (ni l'appli Culticlair, ni le dépôt `veille`, ni Phytoclair).
 - Tu n'inventes jamais un montant ni une date limite. Si la page officielle n'en donne pas, le champ reste vide
   (`dateLimite` : `null`, pas de montant dans le résumé).
