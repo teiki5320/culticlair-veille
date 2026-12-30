@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "misAJourLe": "2026-12-28",
+  "misAJourLe": "2026-12-30",
   "sourceMinistere": {
     "nom": "Aides publiques aux agriculteurs et agricultrices (ministère de l'Agriculture, Aides Agri)",
     "lien": "https://www.data.gouv.fr/datasets/aides-publiques-aux-agriculteurs-et-agricultrices/",
@@ -3353,23 +3353,6 @@
       "dateLimite": null,
       "lien": "https://www.allier.fr/aide/173/1151-les-aides.htm",
       "source": "https://www.allier.fr/1151-les-aides.htm",
-      "verifieLe": "2026-12-27"
-    },
-    {
-      "id": "www-ardeche-fr-guide-des-aides-aide-aux-investissements-reconquete-de-la-chataigneraie-23-27-reconquerir-et-elaguer-chataigniers-sk4gocm3ze",
-      "titre": "Reconquête et élagage des châtaigniers (Ardèche)",
-      "organisme": "Département de l'Ardèche",
-      "resume": "Aide les agriculteurs engagés dans l'AOP Châtaigne d'Ardèche à remettre en état et élaguer leurs châtaigniers. Barème régional de 30 € par arbre, bonus du Département jusqu'à 20 € par arbre dans la limite de 7 000 € par projet ; dossier à déposer auprès de la Région avant les travaux.",
-      "themes": [
-        "autres"
-      ],
-      "perimetre": {
-        "niveau": "departement",
-        "code": "07"
-      },
-      "dateLimite": "2027-12-31",
-      "lien": "https://www.ardeche.fr/guide-des-aides/aide-aux-investissements-reconquete-de-la-chataigneraie-23-27-reconquerir-et-elaguer-chataigniers-Sk4GOcM3Ze",
-      "source": "https://www.ardeche.fr/guide-des-aides/",
       "verifieLe": "2026-12-27"
     },
     {

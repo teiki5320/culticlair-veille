@@ -2,6 +2,11 @@
 
 Chaque passage du robot ajoute ici, en haut, ce qui a changé dans `aides.json`.
 
+## 2026-12-30 — mise à jour automatique (données du ministère du 2026-12-28)
+
+- 332 aides en tout.
+- Retirée : Reconquête et élagage des châtaigniers (Ardèche) (www-ardeche-fr-guide-des-aides-aide-aux-investissements-reconquete-de-la-chataigneraie-23-27-reconquerir-et-elaguer-chataigniers-sk4gocm3ze)
+
 ## 2026-12-28 — mise à jour automatique (données du ministère du 2026-12-28)
 
 - 333 aides en tout.
